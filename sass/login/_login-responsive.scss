@@ -1,0 +1,243 @@
+@charset "UTF-8";
+/*-----------------------------------------------------------------------------------
+
+   Template Name: foxhub
+  Author: Webstrot
+  Version: 1.0.0
+*/
+
+@include for-max-1899 {
+    .logisticLogin .logisticLoginInner .logisticLoginRow .logisticLoginCol .logisticLoginBanner .logisticLoginImgItem.logisticLoginImg3 {
+        left: -120px;
+        bottom: -50px;
+    }
+    .logisticLogin .logisticLoginInner .logisticLoginRow .logisticLoginCol .logisticLoginBanner .logisticLoginImgItem.logisticLoginImg3 img{
+        width: 70%;
+    }
+}
+@include for-max-1799 {
+    .logisticLogin .logisticLoginInner .logisticLoginRow .logisticLoginCol .logisticLoginBanner .logisticLoginImgItem.logisticLoginImg3 {
+        left: -80px;
+        bottom: -50px;
+    }
+    .logisticLogin.logisticSignUp .logisticLoginInner .logisticLoginRow .logisticLoginCol .logisticLoginForm .logisticLoginFormImgGroup .logisticLoginFrm.logisticLoginFormImg2 {
+        right: -75px;
+        top: -60px;
+    }
+    .logisticLogin.logisticSignUp .logisticLoginInner .logisticLoginRow .logisticLoginCol .logisticLoginBanner .logisticLoginImgItem.logisticLoginImg1 {
+        left: -35px;
+        top: -10px;
+    }
+    .logisticLogin.logisticSignUp .logisticLoginInner .logisticLoginRow .logisticLoginCol .logisticLoginBanner .logisticLoginImgItem.logisticLoginImg3 {
+        left: 8px;
+        bottom: -10px;
+    }
+    .logisticLogin.logisticSignUp .logisticLoginInner .logisticLoginRow .logisticLoginCol .logisticLoginBanner .logisticLoginImgItem.logisticLoginImg5 {
+        top: 300px;
+        left: -25px;
+        width: 100px;
+    }
+    .logisticLogin .logisticLoginInner .logisticLoginRow .logisticLoginCol .logisticLoginForm .logisticLoginFormImgGroup .logisticLoginFrm.logisticLoginFormImg1 {
+        left: -37px;
+        top: 40px;
+        animation: mover2 2s infinite alternate;
+        width: 100px;
+    }
+}
+@include for-max-1699 {
+    .logisticLogin .logisticLoginInner .logisticLoginRow .logisticLoginCol .logisticLoginBanner .logisticLoginImgItem.logisticLoginImg3 {
+        left: -14px;
+        bottom: -40px;
+    }
+    .logisticLogin .logisticLoginInner .logisticLoginRow .logisticLoginCol .logisticLoginBanner .logisticLoginImgItem.logisticLoginImg1 {
+        left: -40px;
+    }
+    .logisticLogin .logisticLoginInner .logisticLoginRow .logisticLoginCol .logisticLoginForm .logisticLoginFormImgGroup .logisticLoginFrm.logisticLoginFormImg2 img {
+        width: 90%;
+    }
+}
+@include for-max-1599 {
+    .logisticLogin.logisticSignUp .logisticLoginInner .logisticLoginRow .logisticLoginCol .logisticLoginBanner .logisticLoginImgItem.logisticLoginImg2 {
+        left: 200px;
+        top: 50px;
+    }
+    .logisticLogin.logisticSignUp .logisticLoginInner .logisticLoginRow .logisticLoginCol .logisticLoginBanner .logisticLoginImgItem.logisticLoginImg2 {
+        left: 100px;
+        top: 100px;
+    }
+    .logisticLogin.logisticSignUp .logisticLoginInner .logisticLoginRow .logisticLoginCol .logisticLoginBanner .logisticLoginBannerInner img {
+        width: 200px;
+        animation: zoom1 2s infinite alternate;
+    }
+    .logisticLogin.logisticSignUp .logisticLoginInner .logisticLoginRow .logisticLoginCol .logisticLoginBanner .logisticLoginImgItem.logisticLoginImg4 {
+        right: -45px;
+        width: 150px;
+    }
+}
+@include for-max-1399 {
+    .logisticLogin .logisticLoginInner .logisticLoginRow .logisticLoginCol .logisticLoginBanner .logisticLoginImgItem.logisticLoginImg2 img {
+        width: 80%;
+    }
+    .logisticLogin .logisticLoginInner .logisticLoginRow .logisticLoginCol .logisticLoginBanner .logisticLoginImgItem.logisticLoginImg1 img {
+        width: 80%;
+    }
+    .logisticLogin .logisticLoginInner .logisticLoginRow .logisticLoginCol .logisticLoginBanner .logisticLoginImgItem.logisticLoginImg1 {
+        left: -20px;
+        top: -24px;
+    }
+    .logisticLogin .logisticLoginInner .logisticLoginRow .logisticLoginCol .logisticLoginForm .logisticLoginFormImgGroup .logisticLoginFrm.logisticLoginFormImg2 {
+        top: -72px;
+    }
+    .logisticLogin .logisticLoginInner .logisticLoginRow .logisticLoginCol .logisticLoginForm .logisticLoginFormImgGroup .logisticLoginFrmInner .loginFrm {
+        gap: 10px;
+    }
+    .logisticLogin .logisticLoginInner .logisticLoginRow .logisticLoginCol .logisticLoginForm .logisticLoginFormImgGroup .logisticLoginFrmInner .logisticLoginFrmHead {
+        margin-bottom: 20px;
+    }
+    .logisticError .logisticErrorInner .logisticErrorContent img {
+        width: 80%;
+    }
+}
+@include for-max-1199 {
+    .logisticLogin .logisticLoginInner .logisticLoginRow .logisticLoginCol .logisticLoginBanner .logisticLoginImgItem.logisticLoginImg2 {
+        left: 150px;
+        top: 100px;
+    }
+    .logisticLogin .logisticLoginInner .logisticLoginRow .logisticLoginCol .logisticLoginForm .logisticLoginFormImgGroup .logisticLoginFrm.logisticLoginFormImg2 img {
+        width: 70%;
+    }
+    .logisticLogin .logisticLoginInner .logisticLoginRow .logisticLoginCol .logisticLoginForm .logisticLoginFormImgGroup .logisticLoginFrm.logisticLoginFormImg2 {
+        right: -110px;
+        top: -60px;
+    }
+    .logisticLogin .logisticLoginInner .logisticLoginRow .logisticLoginCol .logisticLoginBanner .logisticLoginImgItem.logisticLoginImg3 {
+        left: 0px;
+        bottom: -20px;
+    }
+    .logisticLogin .logisticLoginInner .logisticLoginRow .logisticLoginCol .logisticLoginBanner .logisticLoginImgItem.logisticLoginImg4 {
+        right: -45px;
+    }
+    .logisticLogin::before {
+        width: 915px;
+        height: 415px;
+    }
+}
+@include for-max-991 {
+    .logisticLogin.logisticSignUp .logisticLoginInner .logisticLoginRow .logisticLoginCol .logisticLoginBanner .logisticLoginImgItem.logisticLoginImg2 {
+        left: 40px;
+        top: 100px;
+    }
+    .logisticLogin.logisticSignUp .logisticLoginInner .logisticLoginRow .logisticLoginCol .logisticLoginBanner .logisticLoginImgItem.logisticLoginImg3 img {
+        width: 100%;
+    }
+    .logisticLogin.logisticSignUp .logisticLoginInner .logisticLoginRow .logisticLoginCol .logisticLoginBanner .logisticLoginImgItem.logisticLoginImg1 {
+        top: -5px;
+        width: 100px;
+    }
+    .logisticLogin.logisticSignUp .logisticLoginInner .logisticLoginRow .logisticLoginCol .logisticLoginBanner .logisticLoginImgItem.logisticLoginImg5 {
+        top: 200px;
+        left: -25px;
+        width: 50px;
+    }
+    .logisticLogin.logisticSignUp .logisticLoginInner .logisticLoginRow .logisticLoginCol .logisticLoginBanner .logisticLoginImgItem.logisticLoginImg4 {
+        right: -45px;
+        width: 100px;
+        top: 30%;
+    }
+    .logisticLogin.logisticSignUp .logisticLoginInner .logisticLoginRow .logisticLoginCol .logisticLoginBanner .logisticLoginImgItem.logisticLoginImg3 {
+        width: 100px;
+    }
+    .logisticLogin.logisticSignUp .logisticLoginInner .logisticLoginRow .logisticLoginCol .logisticLoginForm .logisticLoginFormImgGroup .logisticLoginFrmInner .logisticLoginFrmHead h2 {
+        font-size: 35px;
+    }
+    .logisticLogin.logisticSignUp .logisticLoginInner .logisticLoginRow .logisticLoginCol .logisticLoginBanner .logisticLoginImgItem.logisticLoginImg2 {
+        left: 20px;
+        top: 100px;
+        width: 150px;
+    }
+    .logisticLogin.logisticSignUp .logisticLoginInner .logisticLoginRow .logisticLoginCol .logisticLoginForm .logisticLoginFormImgGroup .logisticLoginFrm.logisticLoginFormImg2 {
+        right: -75px;
+        top: -40px;
+    }
+    .logisticLogin .logisticLoginInner .logisticLoginRow .logisticLoginCol .logisticLoginForm .logisticLoginFormImgGroup .logisticLoginFrmInner .loginFrm .logisticFrmGroup .input-group input {
+        height: 40px;
+    }
+}
+
+@include for-max-767 {
+    .logisticLogin .logisticLoginInner .logisticLoginRow .logisticLoginCol .logisticLoginBanner{
+        display: none;
+    }
+    .logisticLogin .logisticLoginInner .logisticLoginRow {
+        grid-template-columns: 1fr;
+        gap: 0px;
+    }
+    .logisticLogin::before {
+        width: 590px;
+        height: 328px;
+    }
+    .logisticLogin .logisticLoginInner .logisticLoginRow .logisticLoginCol .logisticLoginForm .logisticLoginFormImgGroup .logisticLoginFrmInner .loginFrm .logisticOr span {
+        font-size: 14px;
+    }
+
+}
+
+@include for-max-575 {
+    .logisticLogin.logisticSignUp .logisticLoginInner .logisticLoginRow .logisticLoginCol .logisticLoginForm .logisticLoginFormImgGroup .logisticLoginFrmInner .logisticLoginFrmHead h2 {
+        font-size: 30px;
+    }
+}
+
+
+@include for-max-450 {
+    .logisticLogin .logisticLoginInner .logisticLoginRow .logisticLoginCol .logisticLoginForm .logisticLoginFormImgGroup .logisticLoginFrmInner .logisticLoginFrmHead h2 {
+        font-size: 35px;
+    }
+    .logisticLogin .logisticLoginInner .logisticLoginRow .logisticLoginCol .logisticLoginForm .logisticLoginFormImgGroup .logisticLoginFrmInner .logisticLoginFrmHead p {
+        font-size: 22px;
+    }
+    .logisticLogin .logisticLoginInner .logisticLoginRow .logisticLoginCol .logisticLoginForm .logisticLoginFormImgGroup .logisticLoginFrmInner .logisticLoginFrmHead {
+        margin-bottom: 20px;
+    }
+    .logisticLogin .logisticLoginInner .logisticLoginRow .logisticLoginCol .logisticLoginForm .logisticLoginFormImgGroup .logisticLoginFrmInner .loginFrm {
+        gap: 10px;
+    }
+    .logisticLogin .logisticLoginInner .logisticLoginRow .logisticLoginCol .logisticLoginForm .logisticLoginFormImgGroup .logisticLoginFrmInner .loginFrm .logisticOr {
+        margin: 5px 0;
+    }
+    .logisticLogin .logisticLoginInner .logisticLoginRow .logisticLoginCol .logisticLoginForm .logisticLoginFormImgGroup .logisticLoginFrmInner .loginFrm .logisticLoginSocialIcon ul li a {
+        width: 40px;
+        height: 40px;
+        img {
+            width: 20px;
+            height: 20px;
+            object-fit: contain;
+        }
+    }
+    .logisticLogin .logisticLoginInner .logisticLoginRow .logisticLoginCol .logisticLoginForm .logisticLoginFormImgGroup .logisticLoginFrm.logisticLoginFormImg2 img {
+        width: 50%;
+    }
+    .logisticLogin .logisticLoginInner .logisticLoginRow .logisticLoginCol .logisticLoginForm .logisticLoginFormImgGroup .logisticLoginFrm.logisticLoginFormImg2 {
+        right: -135px;
+        top: -80px;
+    }
+    .logisticLogin .logisticLoginInner .logisticLoginRow .logisticLoginCol .logisticLoginForm .logisticLoginFormImgGroup .logisticLoginFrm.logisticLoginFormImg1 img {
+        width: 60%;
+    }
+    .logisticLogin .logisticLoginInner .logisticLoginRow .logisticLoginCol .logisticLoginForm .logisticLoginFormImgGroup .logisticLoginFrm.logisticLoginFormImg1 {
+        left: -22px;
+    }
+    .logisticLogin .logisticLoginInner .logisticLoginRow .logisticLoginCol .logisticLoginForm .logisticLoginFormImgGroup .logisticLoginFrmInner .loginFrm .logisticFrmTeamGroup {
+        gap: 5px;
+        flex-direction: column;
+    }
+    .logisticLogin .logisticLoginInner .logisticLoginRow .logisticLoginCol .logisticLoginForm .logisticLoginFormImgGroup .logisticLoginFrmInner {
+        padding: 20px;
+    }
+    .logisticLogin .logisticLoginInner .logisticLoginRow .logisticLoginCol .logisticLoginForm .logisticLoginFormImgGroup .logisticLoginFrmInner .loginFrm .accountSignUp p {
+        font-size: 14px;
+    }
+    .logisticLogin.logisticSignUp .logisticLoginInner .logisticLoginRow .logisticLoginCol .logisticLoginForm .logisticLoginFormImgGroup .logisticLoginFrmInner .logisticLoginFrmHead h2 {
+        font-size: 25px;
+    }
+}

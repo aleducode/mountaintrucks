@@ -1,0 +1,152 @@
+@charset "UTF-8";
+/*-----------------------------------------------------------------------------------
+
+   Template Name: foxhub
+  Author: Webstrot
+  Version: 1.0.0
+*/
+
+@include for-max-1599 {
+    .logisticSolutionBusiness .logisticSolutionBusinessInner .logisticSolutionBusinessImgGroup .logisticYearsExperience {
+        top: 50px;
+        left: 200px;
+    }
+    .logisticSolutionBusiness .logisticSolutionBusinessInner .logisticSolutionBusinessImgGroup .cloud01 {
+        top: 0;
+        right: 150px;
+        width: 120px;
+    }
+    .logisticSolutionBusiness .logisticSolutionBusinessInner .logisticSolutionBusinessImgGroup .cloud02 {
+        width: 80px;
+    }
+    .logisticSolutionBusiness .logisticSolutionBusinessInner .logisticSolutionBusinessContent .logisticSolutionBusinessItemGroup .logisticSolutionBusinessItem {
+        padding: 10px;
+        gap: 10px;
+    }
+    .logisticSolutionBusiness .logisticSolutionBusinessInner .logisticSolutionBusinessContent .logisticSolutionBusinessItemGroup .logisticSolutionBusinessItem .logisticSolutionBusinessNumber span {
+        font-size: 30px;
+    }
+}
+@include for-max-1399 {
+    .logisticSolutionBusiness .logisticSolutionBusinessInner .logisticSolutionBusinessImgGroup .logisticYearsExperience {
+        top: 50px;
+        left: 174px;
+    }
+    .logisticSolutionBusiness .logisticSolutionBusinessInner .logisticSolutionBusinessImgGroup .logisticYearsExperience {
+        width: 160px;
+    }
+    .logisticSolutionBusiness .logisticSolutionBusinessInner .logisticSolutionBusinessImgGroup .logisticYearsExperience .logisticYearsExperienceInner p {
+        font-size: 18px;
+    }
+    .logisticSolutionBusiness .logisticSolutionBusinessInner .logisticSolutionBusinessImgGroup .logisticYearsExperience .logisticYearsExperienceInner span {
+        font-size: 28px;
+        width: 60px;
+        height: 60px;
+    }
+}
+
+@include for-max-1199 {
+    .logisticSolutionBusiness .logisticSolutionBusinessInner .logisticSolutionBusinessImgGroup .logisticYearsExperience {
+        top: 10px;
+        left: 145px;
+        width: 140px;
+    }
+    .logisticSolutionBusiness .logisticSolutionBusinessInner .logisticSolutionBusinessImgGroup .cloud01 {
+        top: 0;
+        right: 100px;
+        width: 100px;
+    }
+    .logisticSolutionBusiness .logisticSolutionBusinessInner .logisticSolutionBusinessImgGroup .cloud02 {
+        width: 50px;
+    }
+    .logisticSolutionBusiness .logisticSolutionBusinessInner .logisticSolutionBusinessContent .logisticSolutionBusinessItemGroup .logisticSolutionBusinessItem .logisticSolutionBusinessTxt p {
+        font-size: 16px;
+    }
+    .logisticSolutionBusiness .logisticSolutionBusinessInner .logisticSolutionBusinessContent .logisticSolutionBusinessAuthor {
+        flex-direction: column;
+        gap: 20px;
+    }
+    .logisticInnerPageBanner {
+        padding: 146px 0 60px;
+    }
+}
+@include for-max-991 {
+    .logisticSolutionBusiness .logisticSolutionBusinessInner .logisticSolutionBusinessContent {
+        margin-bottom: 80px;
+    }
+    .logisticSolutionBusiness .logisticSolutionBusinessInner .logisticSolutionBusinessImgGroup .logisticYearsExperience {
+        top: 100px;
+        left: 222px;
+        width: 140px;
+    }
+    .logisticSolutionBusiness .logisticSolutionBusinessInner .logisticSolutionBusinessImgGroup .cloud01 {
+        top: 0;
+        right: 200px;
+        width: 120px;
+    }
+    .logisticSolutionBusiness .logisticSolutionBusinessInner .logisticSolutionBusinessImgGroup .cloud02 {
+        width: 80px;
+    }
+}
+
+@include for-max-767 {
+    .logisticSolutionBusiness .logisticSolutionBusinessInner .logisticSolutionBusinessImgGroup .logisticYearsExperience {
+        top: 40px;
+        left: 165px;
+        width: 140px;
+    }
+    .logisticSolutionBusiness .logisticSolutionBusinessInner .logisticSolutionBusinessImgGroup .cloud01 {
+        top: 0;
+        right: 150px;
+        width: 100px;
+    }
+    .logisticSolutionBusiness .logisticSolutionBusinessInner .logisticSolutionBusinessImgGroup .cloud02 {
+        width: 50px;
+    }
+    .logisticSolutionBusiness .logisticSolutionBusinessInner .logisticSolutionBusinessImgGroup .logisticYearsExperience .logisticYearsExperienceInner p, .logisticCommonHead p {
+        font-size: 16px;
+    }
+    .logisticInnerPageBanner .innerPageBannerInner .logisticCommonHead h2 {
+        margin-bottom: 35px;
+    }
+    .logisticInnerPageBanner .innerPageBannerInner .logisticCommonHead p {
+        margin-bottom: 20px;
+    }
+    .logisticOurTestimonial {
+        padding: 40px 0;
+    }
+    .logisticInnerPageBanner {
+        padding: 126px 0 40px;
+    }
+}
+
+@include for-max-575 {
+    .logisticSolutionBusiness .logisticSolutionBusinessInner .logisticSolutionBusinessContent .logisticSolutionBusinessItemGroup {
+        grid-template-columns: repeat(1, 1fr);
+    }
+    .logisticSolutionBusiness .logisticSolutionBusinessInner .logisticSolutionBusinessContent .logisticCommonHead {
+        margin-bottom: 40px;
+    }
+    .logisticSolutionBusiness .logisticSolutionBusinessInner .logisticSolutionBusinessContent .logisticSolutionBusinessAuthor .logisticAuthor .logisticAuthorTxt h4 {
+        font-size: 22px;
+    }
+    .logisticInnerPageBanner .innerPageBannerInner .logisticBreadcrumb .breadcrumb li {
+        font-size: 16px;
+    }
+}
+
+@include for-max-575 {
+    .logisticInnerPageBanner .innerPageBannerInner .logisticBreadcrumb .breadcrumb li, .logisticSolutionBusiness .logisticSolutionBusinessInner .logisticSolutionBusinessImgGroup .logisticYearsExperience .logisticYearsExperienceInner p, .logisticCommonHead p, .logisticSolutionBusiness .logisticSolutionBusinessInner .logisticSolutionBusinessContent .logisticSolutionBusinessItemGroup .logisticSolutionBusinessItem .logisticSolutionBusinessTxt p, .logisticSolutionBusiness .logisticSolutionBusinessInner .logisticSolutionBusinessContent .logisticSolutionBusinessAuthor .logisticAuthor .logisticAuthorTxt p {
+        font-size: 14px;
+    }
+    .logisticSolutionBusiness .logisticSolutionBusinessInner .logisticSolutionBusinessContent .logisticSolutionBusinessItemGroup .logisticSolutionBusinessItem .logisticSolutionBusinessNumber span {
+        font-size: 24px;
+    }
+    .logisticSolutionBusiness .logisticSolutionBusinessInner .logisticSolutionBusinessContent .logisticSolutionBusinessAuthor .logisticAuthor .logisticAuthorTxt h4 {
+        font-size: 18px;
+    }
+
+    .logisticInnerPageBanner {
+        padding: 100px 0 20px;
+    }
+}

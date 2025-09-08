@@ -1,0 +1,162 @@
+
+@charset "UTF-8";
+/*-----------------------------------------------------------------------------------
+
+   Template Name: foxhub
+  Author: Webstrot
+  Version: 1.0.0
+*/
+
+/************ TABLE OF CONTENTS ***************
+
+  01. faq
+  03. contact details
+  02. map
+
+**********************************************/
+
+/*faq*/
+.logisticFaqSec{
+    padding: 80px 0;
+    .logisticCommonHead{
+        margin-bottom: 40px;
+    }
+    .logisticFaqAccordion{
+        #accordion{
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            .logisticShipAccordionCard{
+                display: flex;
+                align-items: center;
+                gap: 20px;
+                border-radius: 20px;
+                border: 1px solid #ffffff30;
+                background: rgba(255, 255, 255, 0.02);
+                padding: 20px;
+                .card{
+                    background-color: transparent;
+                    width: 100%;
+                    border: 0;
+                    .card-header{
+                        padding: 0;
+                        background-color: transparent;
+                        border: 0;
+
+                        
+                        &:focus{
+                            border: 0;
+                        }
+                        a{
+                            color: $textWhite;
+                            font-family: $vigaFont;
+                            font-size: 20px;
+                            font-weight: 400;
+                            padding: 0;
+                            display: inline-block;
+                            width: 100%;
+                            text-align: left;
+                            border: 0;
+                            position: relative;
+                            &:focus{
+                                border: 0;
+                            }
+                            &:after{
+                                content: "\f107";
+                                font-family: 'FontAwesome';
+                                position: absolute;
+                                top: 0;
+                                right: 0;
+                                transition: all 0.2s ease;
+                                transform: rotate(-90deg);
+                            }
+                            &[aria-expanded="true"]{
+                                margin-bottom: 10px;
+                                &:after{
+                                    transform: rotate(0deg);
+                                }
+                            }
+                        }
+                    }
+                    .card-body{
+                        padding: 0;
+                        border: 0;
+                        p{
+                            color: $textWhite;
+                            font-family: $varelaRoundFont;
+                            font-size: 18px;
+                            font-weight: 400;
+                        }
+                    }
+                }
+
+            }
+        }
+    }
+}
+/*faq*/
+
+/*contact details*/
+.logisticContactDetails{
+    padding: 0px 0 80px;
+    .logisticCapabilitiesCardGroup {
+        margin: 0px 0 20px;
+
+        .logisticCapabilitiesCard {
+            padding: 40px;
+            position: relative;
+
+            &::before {
+                content: "";
+                position: absolute;
+                inset: 0;
+                border-radius: 30px;
+                padding: 1px;
+                background: linear-gradient(80deg, #FF2189 13.83%, #43DCFF 70.07%);
+                -webkit-mask:
+                    linear-gradient(#fff 0 0) content-box,
+                    linear-gradient(#fff 0 0);
+                -webkit-mask-composite: xor;
+                mask-composite: exclude;
+                background-size: 300% 300%;
+                z-index: -1;
+            }
+
+            h4 {
+                color: $textWhite;
+                text-align: center;
+                font-family: $vigaFont;
+                font-size: 36px;
+                font-weight: $fw400;
+            }
+
+            a {
+                color: $textWhite;
+                text-align: center;
+                font-family: $varelaRoundFont;
+                font-size: 18px;
+                font-weight: $fw400;
+                display: block;
+            }
+        }
+    }
+}
+/*contact details*/
+
+/*map*/
+.logisticMap{
+    .logisticMapInner{
+        .logisticMapLocation{
+            iframe{
+                border-radius: 40px;
+                width:100%;
+                height:550px;
+            }
+        }
+    }
+}
+/*map*/
+
+
+
+

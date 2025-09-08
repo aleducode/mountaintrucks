@@ -1,0 +1,425 @@
+@charset "UTF-8";
+/*-----------------------------------------------------------------------------------
+
+   Template Name: foxhub
+  Author: Webstrot
+  Version: 1.0.0
+*/
+
+@include for-max-1799 {
+    .logisticShipAboutUs::before {
+        width: 100%;
+        height: 600px;
+    }
+}
+
+@include for-max-1699 {
+    .logisticShipAboutUs::before {
+        width: 50%;
+        height: 600px;
+    }
+}
+
+@include for-max-1599 {
+    .logisticShipCatgeries .logisticCatgeriesInner:before, .logisticShipCatgeries .logisticCatgeriesInner:after,  .logisticShipOurTeam .logisticOurTeamInner .logisticOurTeamRow::before, .logisticShipOurTeam .logisticOurTeamInner .logisticOurTeamRow::after {
+        width: 100px;
+        height: 100px;
+    }
+    .logisticShipCatgeries .logisticCatgeriesInner:after, .logisticShipOurTeam .logisticOurTeamInner .logisticOurTeamRow::after {
+        left: 0;
+    }
+    .logisticShipCatgeries .logisticCatgeriesInner:before, .logisticShipOurTeam .logisticOurTeamInner .logisticOurTeamRow::before  {
+        right: 0;
+    }
+    .logisticShipTrackPacket {
+        margin-top: 80px;
+    }
+}
+
+@include for-max-1399 {
+    .logisticShipTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry .logisticDelivery .logisticDeliveryInner .logisticDeliveryContant .logisticDeliveryTxt h2 {
+        font-size: 18px;
+    }
+
+    .logisticShipTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry .logisticDelivery .logisticDeliveryInner .logisticDeliveryContant .logisticDeliveryTxt p {
+        font-size: 16px;
+    }
+
+    .logisticShipTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry .logisticDelivery .logisticDeliveryInner .logisticDeliveryContant .logisticDeliveryTxt span {
+        font-size: 14px;
+    }
+
+    .logisticShipTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry .logisticDelivery .logisticDeliveryInner .logisticDeliveryContant .logisticDeliveryTxt a svg {
+        width: 16px;
+    }
+
+    .logisticBannerShipInner .logisticSideTwoInner .logisticSideTwoContent h1 {
+        font-size: 60px;
+    }
+    .logisticBannerShipInner .logisticSideTwoInner .logisticSideTwoContent span.logisticSubHeading {
+        font-size: 32px;
+    }
+
+    .logisticShipCatgeries .logisticCatgeriesInner .logisticCatgeriesBoxGroup .logisticCatgeriesBoxCard {
+        padding: 20px 10px;
+    }
+    .logisticShipCatgeries .logisticCatgeriesInner .logisticCatgeriesBoxGroup .logisticCatgeriesBoxCard .logisticCatgeriesContant h4 {
+        font-size: 20px;
+    }
+    .logisticShipCatgeries .logisticCatgeriesInner .logisticCatgeriesBoxGroup .logisticCatgeriesBoxCard .logisticCatgeriesContant p, .logisticShipAboutUs .logisticShipAboutUsInner .logisticShipAboutUsContant .logisticShipAccordion #accordion .logisticShipAccordionCard .card .card-body p, .logisticShipTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry .logisticIndustry p, .logisticFloatingCarousel .box-text-inner p, .logisticFloatingCarousel .person-title {
+        font-size: 16px
+    }
+    .logisticShipCatgeries .logisticCatgeriesInner .logisticCatgeriesBoxGroup .logisticCatgeriesBoxCard .logisticCatgeriesContant a {
+        font-size: 14px;
+    }
+    .logisticShipAboutUs .logisticShipAboutUsInner .logisticShipAboutUsContant .logisticShipAccordion #accordion .logisticShipAccordionCard .card .card-header a {
+        font-size: 26px;
+    }
+    .logisticShipTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry .logisticDelivery .logisticDeliveryInner .logisticDeliveryContant .logisticDeliveryTxt h2 a, .logisticShipTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry .logisticIndustry h2 a {
+        font-size: 18px;
+    }
+    .logisticShipTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry {
+        grid-template-columns: 400px 1fr;
+    }
+    .logisticBannerImgInner {
+        text-align: center;
+        img{
+            width: 90%;
+        }
+    }
+    .logisticShipTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry .logisticIndustry .logisticDeliveryImg, .logisticShipTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry .logisticDelivery .logisticDeliveryInner .logisticDeliveryImg img, .logisticShipTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry .logisticDelivery .logisticDeliveryInner .logisticDeliveryImg, .logisticShipTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry .logisticDelivery .logisticDeliveryInner .logisticDeliveryImg img {
+        border-radius: 15px;
+    }
+    .logisticShipTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry .logisticIndustry, .logisticShipTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry .logisticDelivery {
+        padding: 40px;
+    }
+    .logisticShipTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry .logisticDelivery {
+        gap: 20px;
+    }
+    .logisticBannerShipInner .logisticSideTwoInner .logisticSideTwoContent h1 {
+        font-size: 50px;
+    }
+    .logisticBannerShipInner .logisticSideTwoInner .logisticSideTwoContent .watchNow .watchNowInner .watchNowTxt span {
+        font-size: 36px;
+    }
+    .watchNowImg img {
+        width: 80px;
+    }
+    .logisticBannerShipInner .logisticSideTwoInner .logisticSideTwoImgGroup .customNavWithProg .customNavBtn button {
+        width: 60px;
+        height: 60px;
+    }
+    .logisticBannerShipInner .logisticSideTwoInner .logisticSideTwoContent span.logisticSubHeading {
+        font-size: 30px;
+    }
+    .logisticShipCatgeries .logisticCatgeriesInner .logisticCatgeriesBoxGroup {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .logisticShipTrackPacket .logisticShipTrackPacketInner {
+        padding: 40px;
+    }
+    .logisticShipTrackPacket .logisticShipTrackPacketInner .logisticShipTrackImg img {
+        bottom: 10px;
+    }
+    .logisticOurTestimonial {
+        padding: 0px 0 150px;
+    }
+    .logisticShipAboutUs .logisticShipAboutUsInner .logisticShipAboutUsContant .logisticShipAccordion #accordion .logisticShipAccordionCard .card .card-header a {
+        font-size: 22px;
+    }
+    .logisticBannerShipInner .logisticSideTwoInner .logisticSideTwoContent p {
+        font-size: 16px;
+    }
+    .logisticShipTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry .logisticIndustry .logisticDeliveryImg img {
+        border-radius: 15px;
+    }
+}
+
+@include for-max-1199 {
+
+    .logisticShipTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry .logisticDelivery {
+        gap: 20px;
+    }
+
+    .logisticShipTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry .logisticDelivery .logisticDeliveryInner .logisticDeliveryImg {
+        height: auto;
+    }
+
+    .logisticShipTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry {
+        grid-template-columns: 400px 1fr;
+    }
+
+    .logisticShipTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry .logisticIndustry h2 {
+        font-size: 20px;
+    }
+
+    .logisticShipTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry .logisticIndustry p {
+        font-size: 16px;
+    }
+
+    .logisticShipTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry .logisticDelivery {
+        padding: 20px;
+        height: 100%;
+        align-items: center;
+    }
+
+    .logisticShipTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry .logisticDelivery:before {
+        width: 100px;
+        height: 100px;
+    }
+
+    .logisticShipTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry .logisticDelivery:before {
+        top: -50px;
+    }
+
+    .logisticShipTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry:before {
+        width: 200px;
+        height: 150px;
+        left: 0px;
+    }
+    .logisticBannerShipInner .logisticSideTwoInner .logisticSideTwoContent h1 {
+        font-size: 40px;
+    }
+    .logisticBannerShipInner .logisticSideTwoInner .logisticSideTwoContent span.logisticSubHeading {
+        font-size: 25px;
+    }
+    .logisticBannerShipInner .logisticSideTwoInner .logisticSideTwoContent .watchNow .watchNowInner .watchNowTxt span {
+        font-size: 30px;
+    }
+    .watchNowImg img {
+        width: 60px;
+    }
+    .logisticBannerShipInner .logisticSideTwoInner .logisticSideTwoContent .watchNow .watchNowInner {
+        gap: 10px;
+    }
+}
+
+@include for-max-991 {
+ 
+    .logisticShipTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry {
+        grid-template-columns: 1fr;
+    }
+    .logisticShipTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry .logisticDelivery {
+        grid-template-columns: repeat(1, 1fr);
+        gap: 40px;
+    }
+    .logisticShipTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry .logisticDelivery .logisticDeliveryInner .logisticDeliveryImg img {
+        width: 100%;
+    }
+
+    .logisticShipTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry .logisticIndustry {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        padding: 40px;
+        z-index: 2;
+    }
+
+    .logisticShipTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry .logisticDelivery:before {
+        right: 10px;
+    }
+    .logisticShipTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry .logisticIndustry .logisticDeliveryImg img {
+        height: auto;
+        width: 100%;
+    }
+    .logisticShipTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry .logisticDelivery .logisticDeliveryInner .logisticDeliveryImg img {
+        height: auto;
+    }
+    .logisticBannerShipInner {
+        height: 90vh;
+    }
+    .logisticShipTrackPacket .logisticShipTrackPacketInner .logisticShipTrackPacketInput .input-group {
+        flex-direction: column;
+    }
+    .logisticShipTrackPacket .logisticShipTrackPacketInner .logisticShipTrackPacketInput input{
+        width: 100%;
+    }
+    .logisticShipAboutUs .logisticShipAboutUsInner .logisticShipAboutUsRow {
+        grid-template-columns: repeat(1, 1fr);
+    }
+    .logisticShipAboutUs::before {
+        width: 97%;
+        top: unset;
+        z-index: -1;
+        bottom: -6%;
+    }
+    .logisticShipTrackPacket .logisticShipTrackPacketInner .logisticShipTrackRow {
+        grid-template-columns: repeat(1, 1fr);
+    }
+    .logisticShipTrackPacket .logisticShipTrackPacketInner .logisticShipTrackImg img {
+        position: static;
+    }
+}
+
+@include for-max-767 {
+    .logisticShipTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry .logisticDelivery {
+        grid-template-columns: repeat(1, 1fr);
+    }
+    .logisticShipTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry .logisticDelivery .logisticDeliveryInner .logisticDeliveryImg img {
+        width: 100%;
+    }
+    .logisticShipAboutUs::before {
+        width: 98%;
+        height: 500px;
+        bottom: -9%;
+    }
+    .logisticBannerShipInner {
+        height: 100%;
+    }
+    .logisticShipCatgeries .logisticCatgeriesInner .logisticCatgeriesBoxGroup {
+        padding: 40px 20px;
+    }
+    .logisticShipTrackPacket {
+        margin-top: 0px;
+    }
+    .logisticBannerShipInner {
+        height: 100%;
+        padding-top: 120px !important;
+    }
+    .logisticBannerShipInner .logisticSideTwoInner .logisticSideTwoContent {
+        padding-bottom: 50px;
+    }
+    .logisticBannerShipInner .logisticSideTwoInner .logisticSideTwoContent .watchNow {
+        margin-top: 30px;
+    }
+    .logisticBannerShipInner .logisticSideTwoInner .logisticSideTwoContent h1 {
+        font-size: 36px;
+    }
+    .logisticShipOurTeam {
+        padding: 0px 0;
+    }
+    .logisticShipOurTeam .logisticOurTeamInner .logisticOurTeamRow::before {
+        top: 0;
+    }
+    .logisticShipOurTeam .logisticOurTeamInner .logisticOurTeamRow::after {
+        bottom: 0;
+    }
+    .logisticShipCatgeries .logisticCatgeriesInner:before, .logisticShipCatgeries .logisticCatgeriesInner:after, .logisticShipOurTeam .logisticOurTeamInner .logisticOurTeamRow::before, .logisticShipOurTeam .logisticOurTeamInner .logisticOurTeamRow::after {
+        width: 60px;
+        height: 60px;
+    }
+    .logisticBannerImg, .logisticShipTodayNews, .logisticShipAboutUs {
+        padding: 40px 0;
+    }
+    .logisticShipTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry .logisticIndustry {
+        padding: 20px;
+    }
+    .logisticShipCatgeries .logisticCatgeriesInner:before {
+        top: -30px;
+    }
+    .logisticShipCatgeries .logisticCatgeriesInner:after {
+        bottom: -30px;
+    }
+    .logisticShipAboutUs .logisticShipAboutUsInner .logisticShipAboutUsRow {
+        gap: 50px;
+    }
+}
+
+@include for-max-575 {
+
+    .logisticShipTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry .logisticDelivery .logisticDeliveryInner .logisticDeliveryContant .logisticDeliveryTxt h2 {
+        font-size: 16px;
+    }
+
+    .logisticShipTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry .logisticDelivery .logisticDeliveryInner .logisticDeliveryContant .logisticDeliveryTxt p {
+        font-size: 14px;
+    }
+
+    .logisticShipTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry .logisticDelivery {
+        grid-template-columns: repeat(1, 1fr);
+        gap: 40px;
+    }
+
+    .logisticShipTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry .logisticDelivery {
+        padding: 40px 30px;
+    }
+    .logisticShipCatgeries .logisticCatgeriesInner .logisticCatgeriesBoxGroup {
+        grid-template-columns: repeat(1, 1fr);
+    }
+    .logisticShipCatgeries .logisticCatgeriesInner .logisticCatgeriesBoxGroup .logisticCatgeriesBoxCard {
+        padding: 20px;
+    }
+    .logisticShipAboutUs::before {
+        display: none;
+    }
+    .logisticShipAboutUs .logisticShipAboutUsInner .logisticShipAboutUsImg .logisticShipAboutUsImgGroup {
+        gap: 20px;
+    }
+    .logisticCommonHead h2 {
+        font-size: 22px;
+    }
+    .logisticCommonHead h2:after {
+        width: 80px;
+    }
+    .logisticBannerShipInner {
+        height: 100%;
+        padding-top: 90px !important;
+    }
+    .logisticBannerShipInner .logisticSideTwoInner .logisticSideTwoImgGroup .customNavWithProg .customNavBtn button {
+        width: 50px;
+        height: 50px;
+        font-size: 24px;
+    }
+    .logisticBannerShipInner .logisticSideTwoInner .logisticSideTwoContent h1 {
+        font-size: 30px;
+    }
+    .logisticBannerShipInner .logisticSideTwoInner .logisticSideTwoContent span.logisticSubHeading {
+        font-size: 22px;
+    }
+    .logisticShipBtn {
+        width: 140px;
+        height: 40px;
+    }
+    .logisticFloatingCarousel .quote-column {
+        width: 100% !important;
+    }
+}
+
+@include for-max-450 {
+    
+    .logisticShipTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry:before {
+        width: 150px;
+        height: 100px;
+    }
+    .logisticShipTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry .logisticIndustry h2 {
+        font-size: 18px;
+    }
+    .logisticShipTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry .logisticIndustry p {
+        font-size: 14px;
+    }
+    .logisticShipTrackPacket .logisticShipTrackPacketInner {
+        padding: 30px;
+    }
+    .logisticBannerShipInner .logisticSideTwoInner .logisticSideTwoContent h1 {
+        font-size: 24px;
+    }
+    .logisticBannerShipInner .logisticSideTwoInner .logisticSideTwoContent span.logisticSubHeading {
+        font-size: 18px;
+    }
+    .logisticBannerShipInner .logisticSideTwoInner .logisticSideTwoContent p {
+        font-size: 14px;
+    }
+    .logisticBannerShipInner .logisticSideTwoInner .logisticSideTwoContent .watchNow .watchNowInner .watchNowTxt span {
+        font-size: 25px;
+    }
+    .watchNowImg img {
+        width: 50px;
+    }
+    .logisticShipAboutUs .logisticShipAboutUsInner .logisticShipAboutUsContant .logisticShipAccordion #accordion .logisticShipAccordionCard .card .card-header a {
+        font-size: 16px;
+    }
+    .logisticShipAboutUs .logisticShipAboutUsInner .logisticShipAboutUsContant .logisticShipAccordion #accordion .logisticShipAccordionCard .logisticShipAccordionIcon span {
+        width: 50px;
+        height: 50px;
+    }
+    .logisticShipCatgeries .logisticCatgeriesInner .logisticCatgeriesBoxGroup .logisticCatgeriesBoxCard .logisticCatgeriesContant p, .logisticShipAboutUs .logisticShipAboutUsInner .logisticShipAboutUsContant .logisticShipAccordion #accordion .logisticShipAccordionCard .card .card-body p, .logisticShipTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry .logisticIndustry p, .logisticFloatingCarousel .box-text-inner p, .logisticFloatingCarousel .person-title {
+        font-size: 12px;
+    }
+    .logisticShipAboutUs .logisticShipAboutUsInner .logisticShipAboutUsContant .logisticShipAccordion #accordion .logisticShipAccordionCard {
+        gap: 10px;
+    }
+    .logisticShipTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry .logisticDelivery {
+        padding: 40px 20px;
+    }
+}
+

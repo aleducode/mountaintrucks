@@ -1,0 +1,448 @@
+@charset "UTF-8";
+/*-----------------------------------------------------------------------------------
+
+   Template Name: foxhub
+  Author: Webstrot
+  Version: 1.0.0
+*/
+
+@include for-max-1799 {
+    .logisticPricingPlans .logisticPricingPlansMask h2 {
+        font-size: 180px;
+    }
+    .logisticShippingEasySteps:after {
+        width: 837px;
+    }
+}
+
+@include for-max-1699 {
+    .logisticTrackBanner .logisticTrackBannerInner .logisticTrackBannerContent h1 {
+        font-size: 360px;
+    }
+}
+
+@include for-max-1699 {
+    .logisticTrackBanner .logisticTrackBannerInner .logisticTrackBannerContent h1 {
+        font-size: 340px;
+    }
+    .logisticPricingPlans .logisticPricingPlansMask h2 {
+        font-size: 160px;
+    }
+    .logisticShippingEasySteps:after {
+        width: 786px;
+        bottom: -334px;
+    }
+    .logisticPricingPlans {
+        padding-top: 90px;
+    }
+}
+
+@include for-max-1599 {
+    .logisticShippingEasySteps:after {
+        width: 735px;
+        bottom: -378px;
+    }
+    .logisticPricingPlans {
+        padding-top: 92px;
+    }
+    .logisticTrackHeader .logisticTrackHeaderInner .logisticMainMenu ul li.trackHeaderLogo {
+        padding: 0 20px;
+    }
+}
+
+@include for-max-1400 {
+    .logisticTrackBanner .logisticTrackBannerInner .logisticTrackBannerContent h1 {
+        font-size: 320px;
+    }
+    .logisticTrackHeader .logisticTrackHeaderInner .logisticMainMenu ul li a, .logisticTrackHeader .logisticTrackHeaderInner .logisticTrackLogin a {
+        font-size: 16px;
+        color: #000;
+        font-weight: 400;
+    }
+    .logisticTrackHeader .logisticTrackHeaderInner .logisticMainMenu ul li a {
+        padding: 10px;
+    }
+}
+@include for-max-1399 {
+    .logisticPricingPlans .logisticPricingPlansMask h2 {
+        font-size: 130px;
+    }
+    .logisticTrackBanner .logisticTrackBannerInner .logisticTrackBannerContent h1 {
+        font-size: 290px;
+    }
+    .logisticTrackBanner::before {
+        height: 85%;
+    }
+    .logisticTrackBanner .logisticTrackBannerInner .logisticTrackBannerContent img {
+        margin-top: -160px;
+    }
+    .logisticShippingEasySteps .logisticShippingEasyStepsInner .logisticShippingSteps .trackingShipping .tracking-list .tracking-item .tracking-content .trackingContentImg .trackingContent p {
+        width: 80%;
+    }
+    .logisticShippingEasySteps .logisticShippingEasyStepsInner .logisticShippingSteps .trackingShipping .tracking-list .tracking-item .tracking-content p, .logisticShippingEasySteps .logisticShippingEasyStepsInner .logisticShippingSteps .trackingShipping .tracking-list .tracking-item .tracking-content .trackingContentImg .trackingContent p {
+        font-size: 16px;
+    }
+    .logisticPricingPlans {
+        padding-top: 70px;
+    }
+    .logisticShippingEasySteps:after {
+        width: 682px;
+        bottom: -422px;
+    }
+    .logisticMoreThanFeatures .logisticMoreThanFeaturesInner .logisticMoreFeaturesBox .logisticFeaturesInnerRow .logisticFeaturesBoxGroup .logisticFeaturesBox h4 {
+        font-size: 22px;
+    }
+    .logisticMoreThanFeatures .logisticMoreThanFeaturesInner .logisticMoreFeaturesBox .logisticFeaturesInnerRow .logisticFeaturesBoxGroup .logisticFeaturesBodrBox p {
+        font-size: 18px;
+    }
+    .logisticMoreThanFeatures .logisticMoreThanFeaturesInner .logisticMoreFeaturesBox .logisticFeaturesInnerRow .logisticFeaturesBoxGroup .logisticFeaturesBox p, .logisticTruckOurBlog .logisticTruckOurBlogInner .logisticTruckOurBlogCardGroup .logisticTruckOurBlogCardItem .logisticTruckOurBlogCardImg .logisticCalner p, .logisticTruckOurBlog .logisticTruckOurBlogInner .logisticTruckOurBlogHead p, .logisticOurAgent .logisticOurAgentInner .logisticOurAgentHead p {
+        font-size: 16px;
+    }
+    .logisticMoreThanFeatures .logisticMoreThanFeaturesInner .logisticMoreFeaturesHead h2, .logisticOurAgent .logisticOurAgentInner .logisticOurAgentHead h2, .logisticTruckAbout .logisticTruckAboutInner .logisticTruckAboutTxt h2, .logisticPricingPlans .logisticPricingPlansInner h2, .logisticShippingEasySteps .logisticShippingEasyStepsInner .logisticShippingEasyHead h2, .logisticTruckGallery .logisticTruckGalleryInner .logisticTruckGalleryHead h2, .logisticTruckOurBlog .logisticTruckOurBlogInner .logisticTruckOurBlogHead h2, .logisticTruckOurNewsletter .logisticTruckOurNewsletterInner .logisticTruckOurNewsletterRow .logisticTruckOurNewsletterCol .logisticTruckOurNewsletterHead h2 {
+        font-size: 32px;
+    }
+    .logisticTruckOurBlog .logisticTruckOurBlogInner .logisticTruckOurBlogCardGroup .logisticTruckOurBlogCardItem .logisticTruckOurBlogCardTxt p a, .logisticOurAgent .logisticOurAgentInner .logisticOurAgentRow .logisticOurAgentCard .logisticOurAgentCardHead .logisticOurAgentName h5 a {
+        font-size: 18px;
+    }
+    .logisticMoreThanFeatures .logisticMoreThanFeaturesInner .logisticMoreFeaturesHead h2::before {
+        width: 80px;
+    }
+    .logisticTracPacket .logisticTracPacketInner .logisticTracPacketRow .logisticTrackPacketCol h2 {
+        font-size: 38px;
+    }
+    .logisticOurAgent .logisticOurAgentInner .logisticOurAgentRow .logisticOurAgentCard .logisticOurAgentCardHead {
+        grid-template-columns: 1fr 64px;
+    }
+    .logisticOurAgent .logisticOurAgentInner .logisticOurAgentRow .logisticOurAgentCard .logisticOurAgentCardHead .logisticOurAgentName span, .logisticTruckAbout .logisticTruckAboutInner .logisticTruckAboutTxt p {
+        font-size: 16px;
+    }
+    .logisticTruckAbout .logisticTruckAboutInner .logisticTruckAboutTxt h4 {
+        font-size: 26px;
+    }
+    .logisticTruckAbout .logisticTruckAboutInner .logisticTruckAboutTxt.logisticTruckAboutTxt1 {
+        padding: 0px 0 100px;
+    }
+    .logisticTruckAbout .logisticTruckAboutInner .logisticTruckAboutTxt.logisticTruckAboutTxt2 {
+        padding: 100px 0 0px;
+    }
+    .logisticPricingPlans .logisticPricingPlansMask h2 {
+        font-size: 120px;
+    }
+    .logisticTruckFooter .logisticFooterInner .logisticFooterRow .lfColumn .logisticFooterHead h4 {
+        font-size: 20px;
+    }
+}
+@include for-max-1199 {
+    .logisticShippingEasySteps:after{
+        display: none;
+    }
+    .logisticShippingSteps {
+        margin-bottom: 40px;
+    }
+    .logisticTruckOurBlog .logisticTruckOurBlogInner .logisticTruckOurBlogCardGroup .logisticTruckOurBlogCardItem .logisticTruckOurBlogCardTxt .logisticTruckOurBlogInnerLst {
+        align-items: self-start;
+        gap: 8px;
+        flex-direction: column;
+    }
+    .logisticTruckOurBlog .logisticTruckOurBlogInner .logisticTruckOurBlogHead p {
+        width: 70%;
+    }
+    .logisticTruckOurNewsletter .logisticTruckOurNewsletterInner .logisticTruckOurNewsletterRow .logisticTruckOurNewsletterCol .logisticTruckOurNewsletterHead p, .logisticTruckFooter .logisticFooterInner .logisticFooterRow .lfColumn .lfPara{
+        font-size: 16px;
+    }
+    .logisticTruckFooter .logisticFooterInner .logisticFooterRow .lfColumn .logisticFooterHead h4 {
+        font-size: 18px;
+    }
+    .logisticTruckFooter .logisticFooterInner .logisticFooterRow .lfColumn .logisticFooterLink ul li a {
+        font-size: 14px;
+    }  
+    .logisticOurAgentCard{
+        margin-bottom: 30px;
+    }
+    .logisticOurAgent .logisticOurAgentInner .logisticOurAgentRow .logisticOurAgentCard .logisticOurAgentCardHead {
+        grid-template-columns: 1fr 100px;
+    }
+    .logisticTrackBanner .logisticTrackBannerInner .logisticTrackBannerContent h1 {
+        font-size: 235px;
+    }
+    .logisticPricingPlans .logisticPricingPlansMask h2 {
+        font-size: 100px;
+    }
+    .logisticPricingPlans .logisticPricingPlansInner p, .logisticTruckGallery .logisticTruckGalleryInner .logisticTruckGalleryHead p {
+        width: 70%;
+    }
+    .logisticPricingPlans .logisticPriceTbl .logisticPriceTblInner .logisticPriceTblCard .logisticPriceTblHead h2 {
+        font-size: 60px;
+    }
+    .logisticPricingPlans {
+        padding-top: 56px;
+    }
+    .logisticOurAgent .logisticOurAgentInner .logisticOurAgentHead p {
+        width: 56%;
+    }
+    .logisticMoreThanFeatures .logisticMoreThanFeaturesInner .logisticMoreFeaturesBox .logisticFeaturesInnerRow .logisticFeaturesBoxGroup .logisticFeaturesBodrBox p {
+        font-size: 16px;
+    }
+
+    .logisticTrackHeader .logisticTrackHeaderInner .logisticMainMenu ul li.trackHeaderLogo {
+        padding: 0 0px;
+        img{
+            width: 160px;
+        }
+    }
+    .logisticTrackHeader .logisticTrackHeaderInner .logisticMainMenu ul li a, .logisticTrackHeader .logisticTrackHeaderInner .logisticTrackLogin a {
+        font-size: 16px;
+    }
+    .logisticTruckAbout .logisticTruckAboutInner .logisticTruckAboutImg.logisticTruckAboutImg1::after, .logisticTruckAbout .logisticTruckAboutInner .logisticTruckAboutImg.logisticTruckAboutImg2::before, .logisticTruckAbout .logisticTruckAboutInner .logisticTruckAboutImg.logisticTruckAboutImg1::before {
+        width: 150px;
+    }
+
+}
+
+@include for-max-991 {
+    .logisticFeaturesImg {
+        margin-top: 50px;
+    }
+    .logisticTracPacket .logisticTracPacketInner .logisticTracPacketRow {
+        grid-template-columns: repeat(1, 1fr);
+        gap: 180px;
+    }
+    .logisticTracPacket .logisticTracPacketInner {
+        margin-top: 0;
+    }
+    .logisticTruckOurBlog .logisticTruckOurBlogInner .logisticTruckOurBlogCardGroup .logisticTruckOurBlogCardItem .logisticTruckOurBlogCardImg img {
+        width: 100%;
+    }
+    .logisticTruckOurBlog .logisticTruckOurBlogInner .logisticTruckOurBlogCardGroup .logisticTruckOurBlogCardItem {
+        margin-bottom: 40px;
+    }
+    .logisticPricingPlans .logisticPricingPlansMask h2 {
+        font-size: 74px;
+    }
+    .logisticTrackBanner .logisticTrackBannerInner .logisticTrackBannerContent h1 {
+        font-size: 170px;
+    }
+    .logisticTrackBanner .logisticTrackBannerInner .logisticTrackBannerContent img {
+        margin-top: -102px;
+    }
+    .logisticTruckAbout .logisticTruckAboutInner .logisticTruckAboutTxt.logisticTruckAboutTxt1 {
+        padding: 0px 0 40px;
+    }
+    .logisticPricingPlans .logisticPricingPlansInner p, .logisticPricingPlans .logisticPriceTbl .logisticPriceTblInner .logisticPriceTblCard .logisticPriceTblHead p {
+        font-size: 16px;
+    }
+    .logisticPricingPlans .logisticPriceTbl .logisticPriceTblInner .logisticPriceTblCard .logisticPriceTblList .logisticPriceTblItem p {
+        font-size: 14px;
+    }
+    .logisticPricingPlans .logisticPriceTbl .logisticPriceTblInner .logisticPriceTblCard .logisticPriceTblHead h2 {
+        font-size: 50px;
+    }
+    .logisticMoreThanFeatures .logisticMoreThanFeaturesInner .logisticMoreFeaturesHead h2, .logisticOurAgent .logisticOurAgentInner .logisticOurAgentHead h2, .logisticTruckAbout .logisticTruckAboutInner .logisticTruckAboutTxt h2, .logisticPricingPlans .logisticPricingPlansInner h2, .logisticShippingEasySteps .logisticShippingEasyStepsInner .logisticShippingEasyHead h2, .logisticTruckGallery .logisticTruckGalleryInner .logisticTruckGalleryHead h2, .logisticTruckOurBlog .logisticTruckOurBlogInner .logisticTruckOurBlogHead h2, .logisticTruckOurNewsletter .logisticTruckOurNewsletterInner .logisticTruckOurNewsletterRow .logisticTruckOurNewsletterCol .logisticTruckOurNewsletterHead h2 {
+        font-size: 28px;
+    }
+    .logisticTracPacket .logisticTracPacketInner .logisticTracPacketRow .logisticTrackPacketCol h2 {
+        font-size: 30px;
+    }
+    .logisticTruckFooter .logisticFooterInner .logisticFooterRow {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    .logisticTruckAbout .logisticTruckAboutInner .logisticTruckAboutTxt.logisticTruckAboutTxt1 {
+        text-align: left;
+    }
+    .logisticTruckAbout .logisticTruckAboutInner .logisticTruckAboutTxt h2::before {
+        left: 0;
+    }
+}
+
+@include for-max-767 {
+    .logisticPricingPlans .logisticPricingPlansMask h2 {
+        font-size: 47px;
+    }
+    .logisticPricingPlans .logisticPricingPlansInner p, .logisticTruckGallery .logisticTruckGalleryInner .logisticTruckGalleryHead p, .logisticTruckOurBlog .logisticTruckOurBlogInner .logisticTruckOurBlogHead p {
+        width: 100%;
+    }
+    .logisticTrackBanner .logisticTrackBannerInner .logisticTrackBannerContent h1 {
+        font-size: 125px;
+    }
+    .logisticTrackBanner .logisticTrackBannerInner .logisticTrackBannerContent img {
+        margin-top: -76px;
+    }
+    .logisticShippingEasySteps .logisticShippingEasyStepsInner .logisticShippingStepsImg {
+        flex-direction: column;
+    }
+    .logisticShippingEasySteps {
+        padding: 0px 0;
+    }
+    .logisticTruckOurBlog {
+        padding: 40px 0;
+    }
+    .logisticTruckOurNewsletter .logisticTruckOurNewsletterInner .logisticTruckOurNewsletterRow {
+        grid-template-columns: repeat(1, 1fr);
+        gap: 20px;
+    }
+    .logisticTruckFooter .logisticFooterInner .logisticFooterRow .lfColumn .logisticFooterHead h4 {
+        font-size: 16px;
+    }
+    .logisticPricingPlans {
+        padding-top: 22px;
+    }
+    .logisticPricingPlans .logisticPriceTbl .logisticPriceTblInner {
+        grid-template-columns: repeat(1, 1fr);
+        gap: 20px;
+    }
+    .logisticPricingPlans .logisticPriceTbl .logisticPriceTblInner .logisticPriceTblCard:nth-child(1) .logisticPriceTblHead, .logisticPricingPlans .logisticPriceTbl .logisticPriceTblInner .logisticPriceTblCard:nth-child(1) .logisticPriceTblList .logisticPriceTblItem,   .logisticPricingPlans .logisticPriceTbl .logisticPriceTblInner .logisticPriceTblCard:nth-child(2) .logisticPriceTblHead, .logisticPricingPlans .logisticPriceTbl .logisticPriceTblInner .logisticPriceTblCard:nth-child(2) .logisticPriceTblList .logisticPriceTblItem {
+        border-right: 1px solid #999;
+    }
+    .logisticPricingPlans .logisticPriceTbl {
+        margin-bottom: 50px;
+    }
+    .logisticTruckAbout .logisticTruckAboutInner .logisticTruckAboutTxt.logisticTruckAboutTxt1 {
+        text-align: left;
+    }
+    .logisticTruckAbout .logisticTruckAboutInner .logisticTruckAboutTxt h2::before {
+        left: 0;
+    }
+    .logisticTruckAbout {
+        padding: 40px 0;
+    }
+    .logisticOurAgent .logisticOurAgentInner .logisticOurAgentHead {
+        align-items: self-start;
+        flex-direction: column;
+    }
+    .logisticOurAgent .logisticOurAgentInner .logisticOurAgentHead p {
+        width: 100%;
+        text-align: left;
+    }
+    .logisticOurAgent .logisticOurAgentInner .logisticOurAgentHead h2 {
+        margin-bottom: 40px;
+    }
+    .logisticOurAgent .logisticOurAgentInner .logisticOurAgentRow .logisticOurAgentCard .logisticOurAgentCardHead .logisticOurAgentName h5 a {
+        font-size: 24px;
+    }
+    .logisticOurAgent .logisticOurAgentInner .logisticOurAgentRow .logisticOurAgentCard .logisticOurAgentCardHead .logisticOurAgentName span {
+        font-size: 18px;
+    }
+    .logisticShippingEasySteps .logisticShippingEasyStepsInner .logisticShippingSteps .trackingShipping .tracking-list .tracking-item .tracking-content .trackingContentImg .trackingContent h6, .logisticShippingEasySteps .logisticShippingEasyStepsInner .logisticShippingSteps .trackingShipping .tracking-list .tracking-item .tracking-content h5 {
+        font-size: 20px;
+    }
+    .logisticTruckFooter .logisticFooterInner .logisticFooterRow .logisticFooterInnerRow {
+        gap: 10px;
+    }
+    .logisticMoreThanFeatures .logisticMoreThanFeaturesInner .logisticMoreFeaturesHead h2, .logisticOurAgent .logisticOurAgentInner .logisticOurAgentHead h2, .logisticTruckAbout .logisticTruckAboutInner .logisticTruckAboutTxt h2, .logisticPricingPlans .logisticPricingPlansInner h2, .logisticShippingEasySteps .logisticShippingEasyStepsInner .logisticShippingEasyHead h2, .logisticTruckGallery .logisticTruckGalleryInner .logisticTruckGalleryHead h2, .logisticTruckOurBlog .logisticTruckOurBlogInner .logisticTruckOurBlogHead h2, .logisticTruckOurNewsletter .logisticTruckOurNewsletterInner .logisticTruckOurNewsletterRow .logisticTruckOurNewsletterCol .logisticTruckOurNewsletterHead h2 {
+        font-size: 24px;
+    }
+    .logisticMoreThanFeatures .logisticMoreThanFeaturesInner .logisticMoreFeaturesBox .logisticFeaturesInnerRow .logisticFeaturesBoxGroup .logisticFeaturesBox h4 {
+        font-size: 20px;
+    }
+    .logisticTruckFooter .logisticFooterInner, .logisticTrustedUsers {
+        padding: 40px 0;
+    }
+    .logisticTruckFooter {
+        padding-top: 100px;
+    }
+    .logisticMoreThanFeatures {
+        padding: 40px 0;
+    }
+    .logisticTruckGallery {
+        padding-top: 40px;
+    }
+    .logisticTruckAbout .logisticTruckAboutInner .logisticTruckAboutTxt h4 {
+        font-size: 20px;
+    }
+    .logisticMoreThanFeatures .logisticMoreThanFeaturesInner .logisticMoreFeaturesBox .logisticFeaturesInnerRow .logisticFeaturesBoxGroup {
+        gap: 0;
+    }
+    .logisticFeaturesBoxGroup .logisticFeaturesBox {
+        margin-bottom: 15px;
+    }
+}
+
+@include for-max-575 {
+    .logisticTruckFooter .logisticFooterInner .logisticFooterRow .logisticFooterInnerRow {
+        grid-template-columns: repeat(1, 1fr);
+        gap: 40px;
+    }
+    .logisticTruckFooter .logisticFooterInner .logisticFooterRow .lfColumn {
+        width: 100%;
+    }
+    .logisticTruckFooter .logisticFooterInner .logisticFooterRow .lfColumn .logisticFooterHead h4 {
+        font-size: 18px;
+    }
+    .logisticTrackBanner .logisticTrackBannerInner .logisticTrackBannerContent h1 {
+        font-size: 100px;
+    }
+    .logisticTrackBanner .logisticTrackBannerInner .logisticTrackBannerContent img {
+        margin-top: -65px;
+    }
+    .logisticTracPacket .logisticTracPacketInner {
+        padding: 20px;
+    }
+    .logisticTracPacket .logisticTracPacketInner .logisticTracPacketRow .logisticTrackPacketCol p {
+        font-size: 16px;
+    }
+    .logisticTrustedUsers .logisticTrustedUsersInner .nav {
+        gap: 12px;
+    }
+    .logisticTrackHeader .logisticTrackMobHeaderInner a.mobLogo img {
+        width: 180px;
+    }
+    .logisticTruckAbout .logisticTruckAboutInner .logisticTruckAboutImg.logisticTruckAboutImg1::after, .logisticTruckAbout .logisticTruckAboutInner .logisticTruckAboutImg.logisticTruckAboutImg2::before, .logisticTruckAbout .logisticTruckAboutInner .logisticTruckAboutImg.logisticTruckAboutImg1::before {
+        width: 120px;
+    }
+    .logisticTruckAbout .logisticTruckAboutInner .logisticTruckAboutImg.logisticTruckAboutImg1, .logisticTruckAbout .logisticTruckAboutInner .logisticTruckAboutImg.logisticTruckAboutImg2 {
+        padding: 15px;
+    }
+    .logisticShippingEasySteps .logisticShippingEasyStepsInner .logisticShippingSteps .trackingShipping .tracking-list .tracking-item .tracking-content p, .logisticShippingEasySteps .logisticShippingEasyStepsInner .logisticShippingSteps .trackingShipping .tracking-list .tracking-item .tracking-content .trackingContentImg .trackingContent p,   .logisticPricingPlans .logisticPricingPlansInner p, .logisticTruckGallery .logisticTruckGalleryInner .logisticTruckGalleryHead p, .logisticTruckOurBlog .logisticTruckOurBlogInner .logisticTruckOurBlogHead p, .logisticOurAgent .logisticOurAgentInner .logisticOurAgentRow .logisticOurAgentCard .logisticOurAgentCardHead .logisticOurAgentName span, .logisticTruckAbout .logisticTruckAboutInner .logisticTruckAboutTxt p,   .logisticMoreThanFeatures .logisticMoreThanFeaturesInner .logisticMoreFeaturesBox .logisticFeaturesInnerRow .logisticFeaturesBoxGroup .logisticFeaturesBox p, .logisticTruckOurBlog .logisticTruckOurBlogInner .logisticTruckOurBlogCardGroup .logisticTruckOurBlogCardItem .logisticTruckOurBlogCardImg .logisticCalner p, .logisticTruckOurBlog .logisticTruckOurBlogInner .logisticTruckOurBlogHead p, .logisticOurAgent .logisticOurAgentInner .logisticOurAgentHead p, .logisticMoreThanFeatures .logisticMoreThanFeaturesInner .logisticMoreFeaturesBox .logisticFeaturesInnerRow .logisticFeaturesBoxGroup .logisticFeaturesBodrBox p {
+        font-size: 14px;
+    }
+    .logisticShippingEasySteps .logisticShippingEasyStepsInner .logisticShippingSteps .trackingShipping .tracking-list .tracking-item .tracking-content .trackingContentImg .trackingContent h6, .logisticShippingEasySteps .logisticShippingEasyStepsInner .logisticShippingSteps .trackingShipping .tracking-list .tracking-item .tracking-content h5 {
+        font-size: 16px;
+    }
+    .logisticShippingEasySteps .logisticShippingEasyStepsInner .logisticShippingSteps .trackingShipping .tracking-list .tracking-item .tracking-icon {
+        font-size: 14px;
+    }
+
+    .logisticTruckOurNewsletter .logisticTruckOurNewsletterInner {
+        padding: 15px;
+    }
+    .logisticTruckOurBlog .logisticTruckOurBlogInner .logisticTruckOurBlogCardGroup .logisticTruckOurBlogCardItem .logisticTruckOurBlogCardTxt p a, .logisticOurAgent .logisticOurAgentInner .logisticOurAgentRow .logisticOurAgentCard .logisticOurAgentCardHead .logisticOurAgentName h5 a{
+        font-size: 16px;
+    }
+    .logisticTracPacket .logisticTracPacketInner .logisticTracPacketRow .logisticTrackPacketCol h2 {
+        font-size: 22px;
+    }
+    .logisticMoreThanFeatures .logisticMoreThanFeaturesInner .logisticMoreFeaturesBox .logisticFeaturesInnerRow .logisticFeaturesBoxGroup .logisticFeaturesBodrBox {
+        padding: 15px;
+    }
+}
+@include for-max-450 {
+    .logisticTracPacket .logisticTracPacketInner .logisticTracPacketRow .logisticTrackPacketCol .logisticTrackPackerForm form input {
+        width: 100%;
+    }
+    .logisticTrackPackerForm{
+        .input-group {
+            width: 100%;
+            flex-direction: column;
+        }
+    }
+}
+@include for-max-375 {
+    .logisticTrackBanner .logisticTrackBannerInner .logisticTrackBannerContent h1 {
+        font-size: 74px;
+    }
+    .logisticTrackBanner .logisticTrackBannerInner .logisticTrackBannerContent img {
+        margin-top: -42px;
+    }
+    .logisticPricingPlans .logisticPricingPlansMask h2 {
+        font-size: 28px;
+    }
+    .logisticMoreThanFeatures .logisticMoreThanFeaturesInner .logisticMoreFeaturesHead h2, .logisticOurAgent .logisticOurAgentInner .logisticOurAgentHead h2, .logisticTruckAbout .logisticTruckAboutInner .logisticTruckAboutTxt h2, .logisticPricingPlans .logisticPricingPlansInner h2, .logisticShippingEasySteps .logisticShippingEasyStepsInner .logisticShippingEasyHead h2, .logisticTruckGallery .logisticTruckGalleryInner .logisticTruckGalleryHead h2, .logisticTruckOurBlog .logisticTruckOurBlogInner .logisticTruckOurBlogHead h2, .logisticTruckOurNewsletter .logisticTruckOurNewsletterInner .logisticTruckOurNewsletterRow .logisticTruckOurNewsletterCol .logisticTruckOurNewsletterHead h2 {
+        font-size: 20px;
+    }
+}
+
+
+
+

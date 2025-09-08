@@ -1,0 +1,1454 @@
+@charset "UTF-8";
+/*-----------------------------------------------------------------------------------
+
+   Template Name: foxhub
+  Author: Webstrot
+  Version: 1.0.0
+*/
+
+@include for-max-1799 {
+    .logisticBanner, .logisticSideTwo{
+        height: 95vh;
+    }
+}
+
+@include for-max-1599 {
+    .logisticCommonHead h2 {
+        font-size: 40px;
+    }
+
+    .logisticDeliveringPossibilities .logisticDeliveringInner .logisticDeliveringRow .logisticDeliveringCol .logisticAllServices .logisticAllServicesListRow .logisticAllServicesListCol ul li {
+        font-size: 20px;
+    }
+
+    .logisticDeliveringPossibilities .logisticDeliveringInner .logisticDeliveringRow .logisticDeliveringCol .logisticAllServices .logisticAllServicesHeading h5 {
+        font-size: 24px;
+    }
+
+    .logisticOurTeam {
+        padding: 0px 0;
+    }
+
+    .logisticOurTestimonial .logisticOurTestimonialInner .logisticOurTestimonialContainer {
+        gap: 50px;
+    }
+
+    .logisticCapabilities {
+        padding: 0px 0 40px;
+    }
+
+    .logisticTodayNews {
+        padding: 0px 0 60px;
+    }
+
+    .logisticBanner .logisticBannerInner .logisticBannerContent::after {
+        width: 800px;
+        right: 0px;
+    }
+    //banner two start
+    .logisticSideTwo .logisticSideTwoInner .logisticSideRow .logisticSideCol .logisticSideTwoContent h1 {
+        font-size: 70px;
+    }
+    //banner two end
+
+
+}
+
+@include for-max-1399 {
+    .logisticFeatures .logisticFeaturesInner .logisticFeaturesGroup {
+        grid-template-columns: 1fr;
+    }
+
+    .logisticFeatures .logisticFeaturesInner .logisticFeaturesGroup .logisticFeaturesContent {
+        width: 600px;
+    }
+
+    .logisticFeatures .logisticFeaturesInner {
+        height: auto;
+    }
+
+    .logisticFeatures .logisticFeaturesInner .logisticFeaturesGroup .logisticFeaturesCardGroup .logisticFeaturesCard {
+        height: 362px;
+        display: flex;
+        align-items: center;
+    }
+
+
+    .logisticOurTestimonial .logisticOurTestimonialInner .logisticOurTestimonialContainer {
+        grid-template-columns: 150px 1fr 150px;
+    }
+
+    .logisticOurTestimonial .logisticOurTestimonialInner .logisticOurTestimonialContainer .logisticOurTestimonialBox p {
+        font-size: 18px;
+    }
+
+    .logisticFooter .logisticFooterInner .logisticFooterRow .lfColumn .logisticFooterHead h4 {
+        font-size: 18px;
+    }
+
+    .logisticFooter .logisticFooterInner .logisticFooterRow .logisticFooterInnerRow,
+    .logisticFooter .logisticFooterInner .logisticFooterRow {
+        gap: 20px;
+    }
+
+    .logisticFooter .logisticFooterInner .logisticFooterRow .lfColumn .logisticFooterLink .contactUs li a img {
+        margin-top: 8px;
+    }
+
+    .logisticTrackPacket .logisticTrackPacketInner {
+        grid-template-columns: 400px 1fr;
+        gap: 50px;
+    }
+
+    .logisticBanner .logisticBannerInner .logisticBannerContent .logisticBannerContentInner h1 {
+        font-size: 150px;
+    }
+
+    .logisticBanner .logisticBannerInner .logisticBannerContent::after {
+        width: 600px;
+        height: 400px;
+        right: 0px;
+    }
+
+    .logisticBanner .logisticBannerInner .logisticBannerContent .logisticLocation .logisticLocationInner .logisticLocationSvg svg {
+        width: 500px;
+    }
+
+    .logisticBanner .logisticBannerInner .logisticBannerContent .logisticLocation {
+        position: absolute;
+        top: -60px;
+        left: -13px;
+    }
+
+    .logisticBanner .logisticBannerInner .logisticBannerContent .logisticLocation .logisticLocationInner .logisticLocationSvg .airplane {
+        top: -15px;
+    }
+
+    .tooltipGroup {
+        top: 90px;
+        right: -340px;
+    }
+
+    .logisticCommonHead h2 {
+        font-size: 32px;
+    }
+
+    .logisticDeliveringPossibilities .logisticDeliveringInner .logisticDeliveringRow .logisticDeliveringCol .logisticAllServices .logisticAllServicesListRow .logisticAllServicesListCol ul li {
+        font-size: 18px;
+    }
+
+    .logisticDeliveringPossibilities .logisticDeliveringInner .logisticDeliveringRow .logisticDeliveringCol .logisticAllServices .logisticAllServicesListRow .logisticAllServicesListCol ul li:before {
+        top: 3px;
+    }
+
+    .logisticTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry .logisticDelivery .logisticDeliveryInner .logisticDeliveryContant .logisticDeliveryTxt h2 {
+        font-size: 18px;
+    }
+
+    .logisticTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry .logisticDelivery .logisticDeliveryInner .logisticDeliveryContant .logisticDeliveryTxt p {
+        font-size: 16px;
+    }
+
+    .logisticTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry .logisticDelivery .logisticDeliveryInner .logisticDeliveryContant .logisticDeliveryTxt span {
+        font-size: 14px;
+    }
+
+    .logisticTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry .logisticDelivery .logisticDeliveryInner .logisticDeliveryContant .logisticDeliveryTxt a svg {
+        width: 16px;
+    }
+
+    .logisticCommonHead.logisticCommonHeadCenter {
+        width: 600px;
+    }
+
+    .logisticLetJoin .logisticLetJoinInner .logisticLetJoinRow:after {
+        top: -80px;
+        right: 0px;
+    }
+
+    .logisticLetJoin .logisticLetJoinInner .logisticLetJoinRow:before {
+        top: -40px;
+        left: 0px;
+    }
+
+    .logisticTrackPacket {
+        margin: 120px 0 80px;
+    }
+
+    .logisticOurTestimonial .logisticOurTestimonialInner .logisticOurTestimonialContainer .logisticOurTestimonialBox .logisticOurTestimonialImg h5 {
+        font-size: 26px;
+    }
+
+    .logisticOurTestimonial .logisticOurTestimonialInner .logisticOurTestimonialContainer .logisticOurTestimonialBox .logisticOurTestimonialImg span {
+        font-size: 18px;
+    }
+
+    .logisticCatgeries .logisticCatgeriesInner .logisticCatgCol .logisticCatgIcon .logisticCatgeriesTitle h4 {
+        font-size: 28px;
+    }
+
+    .logisticFloatingCarousel .box-text-inner p,
+    .logisticFloatingCarousel .person-title {
+        font-size: 18px;
+    }
+
+    .logisticFloatingCarousel .person-name {
+        font-size: 25px;
+    }
+
+    // banner two start
+    .logisticSideTwo .logisticSideTwoInner .logisticSideRow .logisticSideCol .logisticSideTwoContent h1 {
+        font-size: 60px;
+    }
+    .logisticSideTwo .logisticSideTwoInner .logisticSideRow .logisticSideCol .logisticSideTwoImgGroup .logisticSideTwoImgItem.logisticSideTwoImgItem4 img {
+        width: 100px;
+    }
+    .logisticSideTwo .logisticSideTwoInner .logisticSideRow .logisticSideCol .logisticSideTwoImgGroup .logisticSideTwoImgItem.logisticSideTwoImgItem4 {
+        top: 100px;
+        right: 120px;
+    }
+    .logisticSideTwo .logisticSideTwoInner .logisticSideRow .logisticSideCol .logisticSideTwoImgGroup .logisticSideTwoImgItem.logisticSideTwoImgItem5 {
+        right: 20px;
+        top: 180px;
+    }
+    // banner two end
+    .logisticBanner, .logisticSideTwo {
+        height: 85vh;
+    }
+}
+
+@include for-max-1199 {
+    .logisticCapabilities .logisticCapabilitiesInner .logisticCapabilitiesCardGroup .logisticCapabilitiesCard {
+        padding: 20px;
+    }
+
+    .logisticCapabilities .logisticCapabilitiesInner .logisticCapabilitiesCardGroup .logisticCapabilitiesCard h4 {
+        font-size: 28px;
+    }
+
+    .logisticAboutUs .logisticAboutUsInner .logisticAboutUsRow .logisticAboutUsCol .logisticAboutUs .logisticAboutUsNav ul li a {
+        font-size: 24px;
+    }
+
+    .logisticAboutUs .logisticAboutUsInner .logisticAboutUsRow {
+        gap: 40px;
+    }
+
+    .logisticAboutUs .logisticAboutUsInner .logisticAboutUsRow .logisticAboutUsCol .logisticDistances .logisticDistancesInner .logisticDistancesContent h4 {
+        font-size: 24px;
+    }
+
+    .logisticAboutUs .logisticAboutUsInner .logisticAboutUsRow .logisticAboutUsCol .logisticDistances .logisticDistancesInner .logisticDistancesContent p {
+        font-size: 16px;
+    }
+
+    .logisticCatgeries .logisticCatgeriesInner .logisticCatgCol .logisticCatgIcon .logisticCatgeriesTitle h4 {
+        font-size: 24px;
+    }
+
+    .logisticCatgeries .logisticCatgeriesInner .logisticCatgCol .logisticCatgeriesNumber h2 {
+        font-size: 80px;
+    }
+
+    .logisticTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry .logisticDelivery {
+        gap: 20px;
+    }
+
+    .logisticTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry .logisticDelivery .logisticDeliveryInner .logisticDeliveryImg {
+        height: auto;
+    }
+
+    .logisticTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry {
+        grid-template-columns: 400px 1fr;
+    }
+
+    .logisticOurTestimonial .logisticOurTestimonialInner .logisticOurTestimonialContainer .logisticOurTestimonialBox {
+        padding: 60px 40px;
+    }
+
+    .logisticFooter .logisticFooterInner .logisticFooterRow {
+        grid-template-columns: 1fr;
+    }
+
+    .logisticFooter .logisticFooterInner .logisticFooterRow .lfColumn {
+        width: auto;
+        margin: 0;
+    }
+
+    .logisticFooter .logisticFooterInner .logisticFooterRow .lfColumn .logisticFooterHead h4 {
+        margin-bottom: 20px;
+    }
+
+    .logisticFooter .logisticFooterInner .logisticFooterRow {
+        gap: 40px;
+    }
+
+    .logisticFooter .logisticFooterInner .logisticFooterRow .lfColumn.lfFooterLogoCol {
+        width: 500px;
+    }
+
+    .logisticFooter .logisticFooterInner {
+        padding: 80px 0 40px;
+    }
+
+    .logisticAboutUs .logisticAboutUsInner .logisticAboutUsRow .logisticAboutUsCol .logisticAboutUs .logisticAboutUsContant .logisticAboutUsPara p {
+        font-size: 16px;
+    }
+
+    .logisticAboutUs .logisticAboutUsInner .logisticAboutUsRow .logisticAboutUsCol .logisticAboutUs .logisticAboutUsNav ul li a {
+        font-size: 22px;
+    }
+
+    .logisticAboutUs .logisticAboutUsInner .logisticAboutUsRow .logisticAboutUsCol .logisticAboutUs {
+        grid-template-columns: 100px 1fr;
+    }
+
+    .logisticTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry .logisticIndustry h2 {
+        font-size: 20px;
+    }
+
+    .logisticTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry .logisticIndustry p {
+        font-size: 16px;
+    }
+
+    .logisticCommonHead h2 {
+        font-size: 28px;
+    }
+
+    .logisticCatgeries .logisticCatgeriesInner .logisticCatgCol .logisticCatgIcon .logisticCatgeriesTitle {
+        margin-top: 150px;
+        position: relative;
+    }
+
+    .logisticTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry .logisticDelivery {
+        padding: 20px;
+    }
+
+    .logisticTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry .logisticDelivery:before {
+        width: 100px;
+        height: 100px;
+    }
+
+    .logisticTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry .logisticDelivery:before {
+        top: -50px;
+    }
+
+    .logisticTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry:before {
+        width: 200px;
+        height: 150px;
+        left: 0px;
+    }
+
+    .tooltipGroup,
+    .tooltipGroup .tooltip {
+        width: 300px;
+    }
+
+    .tooltipGroup {
+        right: -250px;
+    }
+
+    .tooltipGroup .tooltip {
+        font-size: 15px;
+        padding: 15px;
+    }
+
+    .logisticBanner {
+        height: 84vh;
+        padding: 100px 0 20px;
+    }
+
+    .logisticOurTeam .logisticOurTeamInner .logisticOurTeamRow .logisticOurTeamCol h2 {
+        font-size: 100px;
+    }
+
+    .logisticTrackPacket {
+        margin: 100px 0 80px;
+    }
+
+    // banner two start 
+    .logisticSideTwo .logisticSideTwoInner .logisticSideRow .logisticSideCol .logisticSideTwoContent h1 {
+        font-size: 50px;
+    }
+    .logisticSideTwo .logisticSideTwoInner .logisticSideRow .logisticSideCol .logisticSideTwoImgGroup .logisticSideTwoImgItem.logisticSideTwoImgItem1 {
+        left: 100px;
+        top: 150px;
+    }
+    .logisticSideTwo .logisticSideTwoInner .logisticSideRow .logisticSideCol .logisticSideTwoImgGroup .logisticSideTwoImgItem.logisticSideTwoImgItem3 img {
+        width: 60px;
+    }
+    .logisticSideTwo .logisticSideTwoInner .logisticSideRow .logisticSideCol .logisticSideTwoImgGroup .logisticSideTwoImgItem.logisticSideTwoImgItem4 img {
+        width: 80px;
+    }
+    .logisticSideTwo .logisticSideTwoInner .logisticSideRow .logisticSideCol .logisticSideTwoImgGroup .logisticSideTwoImgItem.logisticSideTwoImgItem4 {
+        top: 120px;
+        right: 120px;
+    }
+    .logisticSideTwo .logisticSideTwoInner .logisticSideRow .logisticSideCol .logisticSideTwoImgGroup .logisticSideTwoImgItem.logisticSideTwoImgItem2 img {
+        width: 60px;
+    }
+    .logisticSideTwo .logisticSideTwoInner .logisticSideRow .logisticSideCol .logisticSideTwoContent .watchNow .watchNowInner .watchNowTxt span {
+        font-size: 40px;
+    }
+    .logisticSideTwo .logisticSideTwoInner .logisticSideRow .logisticSideCol .logisticSideTwoContent .watchNow .watchNowInner .watchNowImg img {
+        width: 80px;
+    }
+    .logisticSideTwo .logisticSideTwoInner .logisticSideRow .logisticSideCol .logisticSideTwoImgGroup .logisticSideTwoImgItem.logisticSideTwoImgItem5 img {
+        width: 60px;
+    }
+    // banner two end 
+    .logisticBlogSingle .logisticBlogSingleGroup {
+        align-items: self-start;
+        justify-content: start;
+        flex-direction: column;
+        gap: 34px;
+    }
+}
+
+@include for-max-991 {
+    .logisticLetJoin .logisticLetJoinInner .logisticLetJoinRow {
+        grid-template-columns: 1fr;
+        align-items: self-start;
+    }
+    .logisticTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry .logisticDelivery {
+        grid-template-columns: repeat(1, 1fr);
+        gap: 40px;
+    }
+    .logisticTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry .logisticDelivery {
+        padding: 40px;
+    }
+    .logisticLetJoin .logisticLetJoinInner .logisticLetJoinRow .logisticLetJoinCol .logisticLetJoinBtn {
+        justify-content: center;
+        .primaryBtn {
+            margin-right: 0px;
+        }
+    }
+
+    .logisticOurTestimonial .logisticOurTestimonialInner .logisticOurTestimonialContainer {
+        grid-template-columns: 1fr;
+    }
+
+    .logisticOurTestimonial .logisticOurTestimonialInner .logisticOurTestimonialContainer .logisticOurTestimonialUser img {
+        width: 150px;
+    }
+
+    .logisticOurTestimonial .logisticOurTestimonialInner .logisticOurTestimonialContainer .logisticOurTestimonialUser {
+        position: absolute;
+        z-index: 2;
+    }
+
+    .logisticOurTestimonial .logisticOurTestimonialInner .logisticOurTestimonialContainer .logisticOurTestimonialUser1 {
+        text-align: left;
+        left: 15px;
+        bottom: 0;
+    }
+
+    .logisticOurTestimonial .logisticOurTestimonialInner .logisticOurTestimonialContainer .logisticOurTestimonialUser2 {
+        text-align: right;
+        right: 15px;
+        bottom: 0;
+    }
+
+    .logisticLetJoin .logisticLetJoinInner {
+        margin-top: 150px;
+    }
+
+    .logisticFeatures .logisticFeaturesInner .logisticFeaturesGroup .logisticFeaturesCardGroup,
+    .logisticDeliveringPossibilities .logisticDeliveringInner .logisticDeliveringRow {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .logisticFeatures .logisticFeaturesInner .logisticFeaturesGroup .logisticFeaturesContent {
+        width: 100%;
+    }
+
+    .logisticOurTeam .logisticOurTeamInner .logisticOurTeamRow .logisticOurTeamCol {
+        margin-bottom: 70px;
+    }
+
+    .logisticTrackPacket {
+        margin: 20px 0 80px;
+    }
+
+    .logisticTrackPacket .logisticTrackPacketInner {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .logisticTrackPacket .logisticTrackPacketInner .logisticTrackPacketImg img {
+        width: 200px;
+    }
+
+    .logisticTrackPacket .logisticTrackPacketInner .logisticTrackPacketImg img {
+        width: 200px;
+        position: static;
+    }
+
+    .logisticTrackPacket .logisticTrackPacketInner {
+        padding: 40px;
+    }
+
+    .logisticCapabilities .logisticCapabilitiesInner .logisticCapabilitiesCardGroup .logisticCapabilitiesCard {
+        margin-bottom: 20px;
+    }
+
+    .logisticAboutUs .logisticAboutUsInner .logisticAboutUsRow {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .logisticCapabilities .logisticCapabilitiesInner .logisticCapabilitiesCardGroup {
+        margin: 50px 0 0px;
+    }
+
+    .logisticTrackPacket {
+        margin: 20px 0 40px;
+    }
+
+    .logisticCatgeries .logisticCatgeriesInner .logisticCatgCol .logisticCatgIcon {
+        margin-bottom: 40px;
+    }
+
+    .logisticTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry {
+        grid-template-columns: 1fr;
+    }
+
+    .logisticTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry .logisticIndustry {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        padding: 160px 40px 40px;
+        z-index: 2;
+    }
+
+    .logisticTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry .logisticDelivery:before {
+        right: 10px;
+    }
+
+    .logisticCatgeries {
+        padding: 40px 0;
+    }
+
+    .logisticOurTeam .logisticOurTeamInner .logisticOurTeamRow .logisticOurTeamCol .logisticTeamNam h4 {
+        font-size: 22px;
+    }
+
+    .logisticLetJoin .logisticLetJoinInner .logisticLetJoinRow:after {
+        width: 100px;
+        height: 100px;
+        top: -30px;
+        right: 0px;
+    }
+
+    .logisticLetJoin .logisticLetJoinInner .logisticLetJoinRow:before {
+        width: 60px;
+        height: 60px;
+        top: -10px;
+        left: 0px;
+    }
+
+    .logisticLetJoin .logisticLetJoinInner .logisticLetJoinRow {
+        gap: 10px;
+        padding: 40px;
+    }
+
+    .logisticFooter .logisticFooterInner .logisticFooterRow .logisticFooterInnerRow {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px 60px;
+    }
+
+    .logisticLetJoin .logisticLetJoinInner {
+        margin-top: 80px;
+    }
+
+    .logisticBanner .logisticBannerInner .logisticBannerContent .logisticBannerContentInner h1 {
+        font-size: 100px;
+    }
+
+    .logisticBanner, .logisticSideTwo {
+        height: 72vh;
+    }
+
+    .logisticBanner .logisticBannerInner .logisticBannerContent .logisticLocation .logisticLocationInner .logisticLocationSvg svg {
+        width: 300px;
+        height: 170px;
+    }
+
+    .logisticBanner .logisticBannerInner .logisticBannerContent .logisticLocation .logisticLocationInner .logisticLocationSvg .airplane img {
+        width: 30px;
+    }
+
+    .logisticBanner .logisticBannerInner .logisticBannerContent .logisticLocation {
+        top: -26px;
+        left: 10px;
+    }
+
+    .tooltipGroup {
+        top: 120px;
+        right: -260px;
+    }
+
+    .logisticBanner .logisticBannerInner .logisticBannerContent .logisticLocation .logisticLocationInner .logisticLocationSvg .airplane {
+        top: -9px;
+        left: -6px;
+    }
+
+    .tooltipGroup {
+        top: 56px;
+        right: -260px;
+    }
+
+    .logisticBanner .logisticBannerInner .logisticBannerContent .logisticBannerContentInner p {
+        font-size: 14px;
+    }
+
+    .logisticFeatures .logisticFeaturesInner .logisticFeaturesGroup .logisticFeaturesCardGroup .logisticFeaturesCard a .logisticFeaturesCardInner {
+        padding: 40px;
+    }
+
+    .logisticFeatures .logisticFeaturesInner .logisticFeaturesGroup .logisticFeaturesCardGroup .logisticFeaturesCard {
+        margin-bottom: 20px;
+    }
+
+    .logisticHeader .logisticHeaderInner .logisticNavBar .headerRightSide {
+        gap: 30px;
+    }
+
+    .main-container,
+    .bg-cirle {
+        height: 180px;
+        width: 180px;
+    }
+
+    .aeroplane {
+        top: 34px;
+        left: 36px;
+
+    }
+
+    .speedmarker_L {
+        left: 28px;
+        top: 72px;
+    }
+
+    .speedmarker_R {
+        left: 86px;
+        top: 124px;
+    }
+
+    .author-info .author-name .person-name {
+        font-size: 20px;
+    }
+
+    .author-info .author-status .person-title {
+        font-size: 16px;
+    }
+
+    .logisticFloatingCarousel .box-text-inner p {
+        font-size: 16px;
+    }
+
+    .logisticOurTestimonial {
+        padding: 80px 0 50px;
+    }
+
+    .logisticFloatingCarousel.wrapper {
+        width: 90%;
+        margin: 0 auto;
+    }
+    // banner two start
+    .logisticSideTwo .logisticSideTwoInner .logisticSideRow .logisticSideCol .logisticSideTwoContent h1 {
+        font-size: 35px;
+    }
+    .logisticSideTwo .logisticSideTwoInner .logisticSideRow .logisticSideCol .logisticSideTwoContent p {
+        font-size: 16px;
+    }
+    .logisticSideTwo .logisticSideTwoInner .logisticSideRow .logisticSideCol .logisticSideTwoImgGroup .logisticSideTwoImgItem.logisticSideTwoImgItem1 {
+        left: 50px;
+        top: 150px;
+    }
+    .logisticSideTwo .logisticSideTwoInner .logisticSideRow .logisticSideCol .logisticSideTwoImgGroup .logisticSideTwoImgItem.logisticSideTwoImgItem2 {
+        bottom: 80px;
+        left: 40px;
+    }
+    .logisticSideTwo .logisticSideTwoInner .logisticSideRow .logisticSideCol .logisticSideTwoImgGroup .logisticSideTwoImgItem.logisticSideTwoImgItem3 {
+        top: 80px;
+        left: 50px;
+    }
+    .logisticSideTwo .logisticSideTwoInner .logisticSideRow .logisticSideCol .logisticSideTwoImgGroup .logisticSideTwoImgItem.logisticSideTwoImgItem4 {
+        top: 100px;
+        right: 90px;
+    }
+    // banner two end
+    .logisticFooter:before {
+        width: 700px;
+        bottom: -46px;
+    }
+    .logisticTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry:before{
+        display: none;
+    }
+}
+
+@include for-max-767 {
+    .logisticCommonHead.logisticCommonHeadCenter {
+        width: 100%;
+    }
+
+    .logisticAboutUs .logisticAboutUsInner {
+        padding: 0 20px;
+    }
+
+    .logisticOurTestimonial .logisticOurTestimonialInner .logisticOurTestimonialContainer .logisticOurTestimonialBox {
+        padding: 60px;
+        margin: 0 40px;
+    }
+
+    .logisticOurTestimonial .logisticOurTestimonialInner .logisticOurTestimonialContainer .logisticOurTestimonialBox p,
+    .box-text-inner p,
+    .author-info .author-status .person-title {
+        font-size: 16px;
+    }
+
+    .author-info .author-name .person-name {
+        font-size: 22px;
+    }
+
+    .logisticOurTestimonial .logisticOurTestimonialInner .logisticOurTestimonialContainer .logisticOurTestimonialBox .logisticOurTestimonialImg h5 {
+        font-size: 20px;
+    }
+
+    .logisticOurTestimonial .logisticOurTestimonialInner .logisticOurTestimonialContainer .logisticOurTestimonialBox .logisticOurTestimonialImg span {
+        font-size: 16px;
+    }
+
+    .logisticCommonHead h2 {
+        font-size: 24px;
+    }
+
+    .logisticOurTestimonial .logisticOurTestimonialInner .logisticOurTestimonialContainer .logisticOurTestimonialBox:after {
+        top: -20px;
+        left: -20px;
+        width: 100px;
+        height: 100px;
+    }
+
+    .logisticOurTestimonial .logisticOurTestimonialInner .logisticOurTestimonialContainer .logisticOurTestimonialUser img {
+        width: 120px;
+    }
+
+    .logisticBanner .logisticBannerInner .logisticBannerContent::after {
+        width: 400px;
+        height: 400px;
+    }
+
+    .logisticBanner {
+        padding: 65px 0 20px;
+    }
+    .logisticBanner, .logisticSideTwo {
+        height: 68vh;
+    }
+
+    .gradientbtn1 {
+        padding: 12px 15px;
+        width: 180px;
+    }
+
+    .tooltipGroup,
+    .tooltipGroup .tooltip {
+        width: 250px;
+    }
+
+    .tooltipGroup {
+        right: -200px;
+    }
+
+    .tooltipGroup .tooltip .locationTxt p {
+        font-size: 12px;
+    }
+
+    .logisticFeatures .logisticFeaturesInner .logisticFeaturesGroup .logisticFeaturesCardGroup .logisticFeaturesCard a .logisticFeaturesCardInner h4 {
+        font-size: 24px;
+    }
+
+    .logisticFeatures {
+        margin-top: 30px;
+    }
+
+    .logisticDeliveringPossibilities {
+        padding: 40px 0;
+    }
+
+    .logisticHeader .logisticHeaderInner {
+        padding: 10px 0;
+        ;
+    }
+
+    .logisticHeader .logisticHeaderInner .logisticNavBar .headerRightSide {
+        gap: 20px;
+    }
+    .indxMain1 {
+        background-size: cover;
+    }
+    // banner two start
+    .logisticSideTwo .logisticSideTwoInner .logisticSideRow .logisticSideCol .logisticSideTwoContent h1 {
+        font-size: 26px;
+    }
+    .logisticSideTwo .logisticSideTwoInner .logisticSideRow {
+        grid-template-columns: 1fr;
+    }
+    .logisticSideTwo .logisticSideTwoInner .logisticSideRow .logisticSideCol .logisticSideTwoImgGroup {
+        position: absolute;
+        height: 100%;
+        width: 100%;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 1;
+    }
+    .logisticSideTwoContent{
+        position: relative;
+        z-index: 2;
+    }
+    .logisticSideTwo .logisticSideTwoInner .logisticSideRow .logisticSideCol .logisticSideTwoImgGroup .logisticSideTwoImgItem.logisticSideTwoImgItem1 img {
+        width: 100px;
+    }
+    .logisticSideTwo .logisticSideTwoInner .logisticSideRow .logisticSideCol .logisticSideTwoImgGroup .logisticSideTwoImgItem.logisticSideTwoImgItem1 {
+        left: unset;
+        top: unset;
+        bottom: 20px;
+        right: 40px;
+    }
+    .logisticSideTwo .logisticSideTwoInner .logisticSideRow .logisticSideCol .logisticSideTwoImgGroup .logisticSideTwoImgItem.logisticSideTwoImgItem2 {
+        bottom: 10px;
+        left: 65px;
+    }
+    .logisticSideTwo .logisticSideTwoInner .logisticSideRow .logisticSideCol .logisticSideTwoImgGroup .logisticSideTwoImgItem.logisticSideTwoImgItem3 {
+        top: 30px;
+        left: 40px;
+    }
+    .logisticSideTwo .logisticSideTwoInner .logisticSideRow .logisticSideCol .logisticSideTwoContent h1 {
+        font-size: 55px;
+    }
+    .logisticSideTwo .logisticSideTwoInner .logisticSideRow .logisticSideCol .logisticSideTwoImgGroup .logisticSideTwoImgItem.logisticSideTwoImgItem4 {
+        top: 60px;
+        right: 60px;
+    }
+    .logisticSideTwo .logisticSideTwoInner .logisticSideRow .logisticSideCol .logisticSideTwoImgGroup .logisticSideTwoImgItem.logisticSideTwoImgItem5 {
+        right: 40px;
+        top: 240px;
+    }
+    // banner two end
+}
+
+@include for-max-575 {
+
+    .tooltipGroup,
+    .tooltipGroup .tooltip {
+        width: 200px;
+    }
+
+    .tooltipGroup {
+        top: 56px;
+        right: -160px;
+    }
+
+    .tooltipGroup .tooltip {
+        font-size: 12px;
+        padding: 12px;
+        gap: 10px;
+    }
+
+    .logisticHeader .logisticHeaderInner .logisticNavBar .headerRightSide {
+        gap: 15px;
+    }
+
+    .logisticHeader .logisticHeaderInner .logisticNavBar .logo img {
+        width: 140px;
+    }
+
+    .logisticDeliveringPossibilities .logisticDeliveringInner .logisticDeliveringRow .logisticDeliveringCol .logisticAllServices .logisticAllServicesListRow {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .logisticDeliveringPossibilities .logisticDeliveringInner .logisticDeliveringRow .logisticDeliveringCol .logisticAllServices .logisticAllServicesListRow .logisticAllServicesListCol ul li,
+    .logisticDeliveringPossibilities .logisticDeliveringInner .logisticDeliveringRow .logisticDeliveringCol .logisticAllServices p,
+    .logisticTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry .logisticDelivery .logisticDeliveryInner .logisticDeliveryContant .logisticDeliveryTxt h2 {
+        font-size: 16px;
+    }
+
+    .logisticDeliveringPossibilities .logisticDeliveringInner .logisticDeliveringRow .logisticDeliveringCol .logisticAllServices .logisticAllServicesHeading h5,
+    .logisticAboutUs .logisticAboutUsInner .logisticAboutUsRow .logisticAboutUsCol .logisticAboutUs .logisticAboutUsNav ul li a,
+    .logisticAboutUs .logisticAboutUsInner .logisticAboutUsRow .logisticAboutUsCol .logisticDistances .logisticDistancesInner .logisticDistancesContent h4 {
+        font-size: 20px;
+    }
+
+    .logisticAboutUs .logisticAboutUsInner .logisticAboutUsRow .logisticAboutUsCol .logisticDistances .logisticDistancesInner .logisticDistancesContent p,
+    .logisticCommonHead p,
+    .logisticTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry .logisticDelivery .logisticDeliveryInner .logisticDeliveryContant .logisticDeliveryTxt p,
+    .logisticFeatures .logisticFeaturesInner .logisticFeaturesGroup .logisticFeaturesCardGroup .logisticFeaturesCard a .logisticFeaturesCardInner p,
+    .logisticFooter .logisticFooterInner .logisticFooterRow .lfColumn .logisticFooterLink ul li a,
+    .logisticFooter .logisticFooterCopyright p,
+    .logisticAboutUs .logisticAboutUsInner .logisticAboutUsRow .logisticAboutUsCol .logisticAboutUs .logisticAboutUsContant .logisticAboutUsPara p,
+    .logisticAboutUs .logisticAboutUsInner .logisticAboutUsRow .logisticAboutUsCol .logisticAboutUs .logisticAboutUsContant .logisticProgress .logisticProgressBar .logisticProgContant .logisticProgName h2,
+    .logisticOurTestimonial .logisticOurTestimonialInner .logisticOurTestimonialContainer .logisticOurTestimonialBox p,
+    .box-text-inner p {
+        font-size: 14px;
+    }
+
+    .logisticTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry .logisticDelivery {
+        grid-template-columns: repeat(1, 1fr);
+        gap: 40px;
+    }
+
+    .logisticTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry .logisticDelivery {
+        padding: 40px 30px;
+    }
+
+    .logisticFooter .logisticFooterInner .logisticFooterRow .lfColumn.lfFooterLogoCol {
+        width: 100%;
+    }
+
+    .logisticFooter .logisticFooterInner .logisticFooterRow .lfColumn .lfPara {
+        font-size: 16px;
+    }
+
+    .logisticOurTestimonial .logisticOurTestimonialInner .logisticOurTestimonialContainer .logisticOurTestimonialBox {
+        padding: 40px;
+        margin: 0 10px;
+    }
+
+    .logisticAboutUs .logisticAboutUsInner .logisticAboutUsRow .logisticAboutUsCol .logisticAboutUs .logisticAboutUsContant .logisticProgress .logisticProgressBar .progress {
+        height: 5px;
+    }
+
+    .logisticTrackPacket .logisticTrackPacketInner {
+        padding: 20px;
+    }
+
+    .logisticDeliveringPossibilities .logisticDeliveringInner .logisticDeliveringRow .logisticDeliveringCol .logisticDeliver {
+        margin-top: 50px;
+    }
+
+    .logisticFeatures .logisticFeaturesInner .logisticFeaturesGroup .logisticFeaturesCardGroup .logisticFeaturesCard {
+        margin-bottom: 0px;
+    }
+
+    .logisticFeatures .logisticFeaturesInner .logisticFeaturesGroup .logisticFeaturesCardGroup {
+        gap: 80px;
+    }
+
+    .logisticBanner .logisticBannerInner .logisticBannerContent .logisticBannerContentInner h1 {
+        font-size: 60px;
+    }
+
+    .logisticBanner .logisticBannerInner .logisticBannerContent .logisticLocation {
+        top: -20px;
+        left: 10px;
+    }
+
+    .logisticBanner .logisticBannerInner .logisticBannerContent .logisticLocation .logisticLocationInner .logisticLocationSvg svg {
+        width: 200px;
+        height: 100px;
+    }
+
+    .logisticBanner .logisticBannerInner .logisticBannerContent .logisticLocation .logisticLocationInner .logisticLocationSvg .airplane {
+        top: -18px;
+        left: -6px;
+    }
+
+    .logisticBanner .logisticBannerInner .logisticBannerContent .logisticLocation .logisticLocationInner .logisticLocationSvg .airplane img {
+        width: 25px;
+    }
+
+    .tooltipGroup {
+        top: 26px;
+        right: -160px;
+    }
+
+    .logisticAboutUs .logisticAboutUsInner .logisticAboutUsRow .logisticAboutUsCol .logisticDistances:after {
+        border-radius: 30px;
+        top: -10px;
+        left: -10px;
+    }
+
+    .logisticCatgeries:before,
+    .logisticCatgeries:after {
+        width: 80px;
+        height: 80px;
+        top: 20px;
+    }
+
+    .logisticCatgeries:before {
+        left: 20px;
+    }
+
+    .logisticCatgeries:after {
+        right: 20px;
+    }
+
+    .logisticOurTestimonial .logisticOurTestimonialInner .logisticOurTestimonialContainer .logisticOurTestimonialBox {
+        padding: 60px 20px;
+        margin: 0 10px;
+    }
+
+    .logisticOurTestimonial .logisticOurTestimonialInner .logisticOurTestimonialContainer .logisticOurTestimonialBox .logisticOurTestimonialImg img {
+        width: 60px;
+        height: 60px;
+    }
+
+    .logisticAboutUs .logisticAboutUsInner .logisticAboutUsRow .logisticAboutUsCol .logisticAboutUs .logisticAboutUsNav ul li a {
+        font-size: 16px;
+    }
+
+    .logisticAboutUs .logisticAboutUsInner .logisticAboutUsRow .logisticAboutUsCol .logisticAboutUs {
+        grid-template-columns: 80px 1fr;
+    }
+
+    .logisticAboutUs .logisticAboutUsInner .logisticAboutUsRow .logisticAboutUsCol .logisticAboutUs .logisticAboutUsContant .logisticProgress .logisticProgressBar .logisticProgContant .logisticProgPercent span {
+        font-size: 12px;
+    }
+
+    .logisticCatgeries .logisticCatgeriesInner .logisticCatgCol .logisticCatgeriesNumber h2 {
+        font-size: 60px;
+    }
+
+    .logisticCommonHead h2 {
+        font-size: 20px;
+    }
+
+    .logisticLetJoin .logisticLetJoinInner .logisticLetJoinRow {
+        padding: 40px 20px;
+    }
+
+    .logisticOurTestimonial .logisticOurTestimonialInner .logisticOurTestimonialContainer .logisticOurTestimonialBox:after {
+        top: 0px;
+        left: -10px;
+        width: 50px;
+        height: 50px;
+    }
+
+    .logisticOurTeam .logisticOurTeamInner .logisticOurTeamRow .logisticOurTeamCol .logisticTeamNam h4 {
+        font-size: 18px;
+    }
+
+    .logisticOurTeam .logisticOurTeamInner .logisticOurTeamRow .logisticOurTeamCol .logisticTeamNam span {
+        font-size: 14px;
+    }
+
+    .logisticTrackPacket .logisticTrackPacketInner:after {
+        width: 80px;
+        height: 80px;
+    }
+
+    .logisticTrackPacket .logisticTrackPacketInner .logisticTrackPacketImg img {
+        width: 100px;
+    }
+
+    .logisticTrackPacket .logisticTrackPacketInner .logisticTrackPacketFrm .logisticTrackPacketInput .input-group .input-group-text {
+        padding: 6px 20px;
+        font-size: 12px;
+    }
+
+    .logisticCapabilities .logisticCapabilitiesInner .logisticCapabilitiesCardGroup .logisticCapabilitiesCard h4 {
+        font-size: 22px;
+    }
+
+    .logisticCapabilities .logisticCapabilitiesInner .logisticCapabilitiesCardGroup .logisticCapabilitiesCard p {
+        font-size: 16px;
+    }
+
+    .headerRightSide svg {
+        width: 24px;
+        height: 24px;
+    }
+    .logisticBanner, .logisticSideTwo {
+        height: 56vh;
+    }
+    // banner top start
+    .logisticSideTwo .logisticSideTwoInner .logisticSideRow .logisticSideCol .logisticSideTwoContent h1 {
+        font-size: 38px;
+    }
+    .logisticSideTwo .logisticSideTwoInner .logisticSideRow .logisticSideCol .logisticSideTwoContent .watchNow .watchNowInner .watchNowTxt span {
+        font-size: 30px;
+    }
+    .logisticSideTwo .logisticSideTwoInner .logisticSideRow .logisticSideCol .logisticSideTwoContent .watchNow .watchNowInner .watchNowImg img {
+        width: 60px;
+    }
+    .logisticSideTwo .logisticSideTwoInner .logisticSideRow .logisticSideCol .logisticSideTwoImgGroup .logisticSideTwoImgItem.logisticSideTwoImgItem5 {
+        right: 40px;
+        top: 220px;
+    }
+    // banner top end
+    .logisticFooter:before {
+        width: 90%;
+        bottom: -70px;
+    }
+
+}
+
+@include for-max-450 {
+    .logisticFooter .logisticFooterInner .logisticFooterRow .logisticFooterInnerRow {
+        grid-template-columns: repeat(1, 1fr);
+        gap: 40px;
+    }
+
+    .logisticTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry .logisticDelivery {
+        padding: 40px 20px;
+    }
+
+    .logisticFooter .logisticFooterInner .logisticFooterRow .lfColumn .lfPara {
+        font-size: 14px;
+    }
+
+    .logisticLetJoin .logisticLetJoinInner .logisticLetJoinRow:after {
+        width: 60px;
+        height: 60px;
+        top: -30px;
+    }
+
+    .logisticLetJoin .logisticLetJoinInner .logisticLetJoinRow:before {
+        width: 50px;
+        height: 50px;
+    }
+
+    .logisticLetJoin .logisticLetJoinInner .logisticLetJoinRow .logisticLetJoinCol .logisticLetJoinBtn .letJoinBtn {
+        padding: 8px 40px;
+    }
+
+    .logisticAboutUs .logisticAboutUsInner {
+        padding: 0 0px;
+    }
+
+    .logisticOurTestimonial .logisticOurTestimonialInner .logisticOurTestimonialContainer .logisticOurTestimonialBox p,
+    .logisticOurTestimonial .logisticOurTestimonialInner .logisticOurTestimonialContainer .logisticOurTestimonialBox .logisticOurTestimonialImg span,
+    .logisticAboutUs .logisticAboutUsInner .logisticAboutUsRow .logisticAboutUsCol .logisticDistances .logisticDistancesInner .logisticDistancesContent p {
+        font-size: 12px;
+    }
+
+    .logisticOurTestimonial .logisticOurTestimonialInner .logisticOurTestimonialContainer .logisticOurTestimonialBox .logisticOurTestimonialImg h5,
+    .logisticAboutUs .logisticAboutUsInner .logisticAboutUsRow .logisticAboutUsCol .logisticDistances .logisticDistancesInner .logisticDistancesContent h4 {
+        font-size: 16px;
+    }
+
+    .logisticFeatures .logisticFeaturesInner {
+        padding: 10px;
+    }
+
+    .logisticCommonHead .logisticFeaturesIcon img {
+        width: 50px;
+    }
+
+    .logisticBanner .logisticBannerInner .logisticBannerContent .logisticBannerContentInner p {
+        font-size: 12px;
+    }
+
+    .gradientbtn1 {
+        font-size: 14px;
+        padding: 12px 15px;
+        width: 120px;
+    }
+
+    .logisticBanner .logisticBannerInner .logisticBannerContent::after {
+        width: 200px;
+        height: 300px;
+    }
+
+    .logisticBanner .logisticBannerInner .logisticBannerContent .logisticBannerContentInner p {
+        width: 80%;
+    }
+
+    .logisticBanner .logisticBannerInner .logisticBannerContent .logisticBannerContentInner h1 {
+        font-size: 45px;
+    }
+
+    .tooltipGroup,
+    .tooltipGroup .tooltip {
+        width: 150px;
+    }
+
+    .tooltipGroup .tooltip .locationTxt p {
+        font-size: 10px;
+    }
+
+    .logisticBanner .logisticBannerInner .logisticBannerContent .logisticLocation {
+        top: -38px;
+        left: 2px;
+    }
+
+    .tooltipGroup .tooltip:after {
+        top: -8px;
+    }
+
+    .tooltipGroup .tooltip {
+        padding: 12px;
+        gap: 8px;
+        padding: 8px;
+    }
+
+    .logisticBanner {
+        padding: 65px 0 20px;
+    }
+    .logisticBanner, .logisticSideTwo {
+        height: 46vh;
+    }
+
+    .tooltipGroup {
+        top: 24px;
+        right: -106px;
+    }
+
+    .logisticDeliveringPossibilities .logisticDeliveringInner .logisticDeliveringRow .logisticDeliveringCol .logisticAllServices .logisticAllServicesListRow .logisticAllServicesListCol ul li {
+        font-size: 14px;
+    }
+
+    .logisticDeliveringPossibilities .logisticDeliveringInner .logisticDeliveringRow .logisticDeliveringCol .logisticAllServices .logisticAllServicesHeading h5 {
+        font-size: 18px;
+    }
+
+    .logisticTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry:before {
+        width: 150px;
+        height: 100px;
+    }
+
+    .logisticTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry .logisticIndustry {
+        padding: 100px 40px 40px;
+    }
+
+    .logisticTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry .logisticIndustry h2 {
+        font-size: 18px;
+    }
+
+    .logisticTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry .logisticIndustry p {
+        font-size: 14px;
+    }
+
+    .author-info .author-status .person-title {
+        font-size: 14px;
+    }
+
+    .author-info .author-name .person-name {
+        font-size: 18px;
+    }
+    // banner two start
+    .logisticSideTwo .logisticSideTwoInner .logisticSideRow .logisticSideCol .logisticSideTwoContent h1 {
+        font-size: 30px;
+    }
+    .logisticSideTwo .logisticSideTwoInner .logisticSideRow .logisticSideCol .logisticSideTwoContent form .input-group {
+        flex-direction: column;
+    }
+    .logisticSideTwo .logisticSideTwoInner .logisticSideRow .logisticSideCol .logisticSideTwoContent form .input-group input {
+        width: 100%;
+    }
+
+    .logisticSideTwo .logisticSideTwoInner .logisticSideRow .logisticSideCol .logisticSideTwoContent p {
+        font-size: 14px;
+    }
+    .logisticSideTwo .logisticSideTwoInner .logisticSideRow .logisticSideCol .logisticSideTwoContent .watchNow .watchNowInner .watchNowTxt span {
+        font-size: 24px;
+    }
+    .logisticSideTwo .logisticSideTwoInner .logisticSideRow .logisticSideCol .logisticSideTwoContent .watchNow .watchNowInner .watchNowImg img {
+        width: 50px;
+    }
+    .logisticSideTwo .logisticSideTwoInner .logisticSideRow .logisticSideCol .logisticSideTwoImgGroup .logisticSideTwoImgItem.logisticSideTwoImgItem1 {
+        left: unset;
+        top: unset;
+        bottom: 20px;
+        right: 15px;
+    }
+    .logisticSideTwo .logisticSideTwoInner .logisticSideRow .logisticSideCol .logisticSideTwoImgGroup .logisticSideTwoImgItem.logisticSideTwoImgItem2 img {
+        width: 40px;
+    }
+    .logisticSideTwo .logisticSideTwoInner .logisticSideRow .logisticSideCol .logisticSideTwoImgGroup .logisticSideTwoImgItem.logisticSideTwoImgItem2 {
+        bottom: 20px;
+        left: 40px;
+    }
+    .logisticSideTwo .logisticSideTwoInner .logisticSideRow .logisticSideCol .logisticSideTwoImgGroup .logisticSideTwoImgItem.logisticSideTwoImgItem3 img {
+        width: 40px;
+    }
+    .logisticSideTwo .logisticSideTwoInner .logisticSideRow .logisticSideCol .logisticSideTwoImgGroup .logisticSideTwoImgItem.logisticSideTwoImgItem3 {
+        top: 20px;
+        left: 20px;
+    }
+    .logisticSideTwo .logisticSideTwoInner .logisticSideRow .logisticSideCol .logisticSideTwoImgGroup .logisticSideTwoImgItem.logisticSideTwoImgItem4 img {
+        width: 40px;
+    }
+    .logisticSideTwo .logisticSideTwoInner .logisticSideRow .logisticSideCol .logisticSideTwoImgGroup .logisticSideTwoImgItem.logisticSideTwoImgItem4 {
+        top: 30px;
+        right: 20px;
+    }
+    .logisticSideTwo .logisticSideTwoInner .logisticSideRow .logisticSideCol .logisticSideTwoImgGroup .logisticSideTwoImgItem.logisticSideTwoImgItem5 img {
+        width: 40px;
+    }
+    .logisticSideTwo .logisticSideTwoInner .logisticSideRow .logisticSideCol .logisticSideTwoImgGroup .logisticSideTwoImgItem.logisticSideTwoImgItem5 {
+        right: 60px;
+        top: 150px;
+    }
+    .logisticSideTwo .logisticSideTwoInner .logisticSideRow .logisticSideCol .logisticSideTwoContent .watchNow .watchNowInner {
+        gap: 10px;
+    }
+    .logisticSideTwo .logisticSideTwoInner .logisticSideRow .logisticSideCol .logisticSideTwoImgGroup .logisticSideTwoImgItem.logisticSideTwoImgItem1 img {
+        width: 80px;
+    }
+    .logisticSideTwo .logisticSideTwoInner .logisticSideRow .logisticSideCol .logisticSideTwoContent form .input-group button {
+        justify-content: center;
+    }
+    // banner two end
+    .logisticSideTwo .logisticSideTwoInner .logisticSideRow .logisticSideCol .logisticSideTwoContent p, .logisticSideTwo .logisticSideTwoInner .logisticSideRow .logisticSideCol .logisticSideTwoContent form {
+        margin-bottom: 20px;
+    }
+    .logisticSideTwo .logisticSideTwoInner .logisticSideRow .logisticSideCol .logisticSideTwoContent h1 {
+        font-size: 22px;
+    }
+    .logisticTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry .logisticDelivery .logisticDeliveryInner .logisticDeliveryImg img, .logisticTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry .logisticDelivery .logisticDeliveryInner .logisticDeliveryImg {
+        border-radius: 15px;
+    }
+    .logisticTodayNews .logisticTodayNewsInner .logisticTodayNewsIndustry:before{
+        display: none;
+    }
+}
+
+
+// Our Testimonial responsive
+
+@media (min-width:640px) {
+    .logisticFloatingCarousel {
+        .logisticFloatingCarousel.wrapper {
+            padding-bottom: 150px;
+        }
+
+        .col-active {
+            width: 75% !important;
+            height: unset !important;
+            transform: translateX(-50%) !important;
+            top: 0 !important;
+            left: 50% !important;
+        }
+    }
+}
+
+@media (min-width:840px) {
+    .logisticFloatingCarousel {
+        .col-active {
+            width: 50% !important;
+        }
+    }
+}
+
+@media (min-width:1200px) {
+    .logisticFloatingCarousel {
+        .col-active {
+            width: 33.33% !important;
+            height: unset !important;
+            transform: translate(-50%, -50%) !important;
+            top: 50% !important;
+            left: 50% !important;
+        }
+    }
+}
+
+@media (max-width:767px) {
+    .logisticFloatingCarousel {
+
+        .quote-column {
+            width: 90% !important;
+            top: 0 !important;
+            position: absolute;
+            opacity: 0;
+            transform: translateX(-50%) !important;
+            left: 50%;
+            height: auto !important;
+            z-index: 0;
+            transition: .5s all;
+        }
+
+        .col-active {
+            opacity: 1;
+            z-index: 1;
+        }
+
+        .col-inner {
+            max-width: 100%;
+        }
+
+        .author-meta {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.432);
+        }
+
+        .image-cover {
+            position: relative;
+            width: 30%;
+            max-width: 140px;
+            float: left;
+            aspect-ratio: 1/1;
+            overflow: hidden;
+            border-radius: 1.3rem 0rem 1.3rem 0rem;
+            z-index: 1;
+        }
+
+        .quote-wrapper {
+            visibility: visible;
+        }
+
+        .quote-wrapper .quote-symbol {
+            font-size: 90px;
+        }
+
+        .quote-row {
+            min-height: 450px !important;
+        }
+    }
+
+    .logisticOurTestimonial {
+        padding: 80px 0 0px;
+    }
+
+    .logisticFloatingCarousel .quote-wrapper .quote-symbol {
+        display: flex;
+        align-items: center;
+        padding: 10px;
+    }
+
+    .logisticFloatingCarousel .quote-wrapper .quote-symbol:first-child {
+        justify-content: end;
+    }
+
+    .logisticFloatingCarousel .quote-wrapper .quote-symbol:last-child {
+        justify-content: start;
+    }
+}
+@media (max-width:575px) {
+    .logisticFloatingCarousel .quote-column.col-active,
+    .logisticFloatingCarousel .quote-column {
+        border-radius: 25px;
+    }
+
+    .logisticFloatingCarousel .quote-column.col-active:after {
+        border-radius: 25px;
+    }
+    .logisticFloatingCarousel .box-text-inner p{
+        font-size: 14px;
+    }
+}
+@media (max-width:375px) {
+    .logisticFloatingCarousel .quote-row {
+        min-height: 450px !important;
+    }
+    .logisticLetJoin .logisticLetJoinInner {
+        margin-top: 40px;
+    }
+    
+}
+
+
+
+
+
+
+
+
+
+
+

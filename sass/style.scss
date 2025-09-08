@@ -1,0 +1,63 @@
+@charset "UTF-8";
+/*-----------------------------------------------------------------------------------
+
+   Template Name: foxhub
+  Author: Webstrot
+  Version: 1.0.0
+*/
+
+// import common CSS 
+@import 'common/common';
+
+// import home cargo
+@import 'home-cargo/home-cargo';
+
+// import home ship
+@import 'home-ship/home-ship';
+
+// import header
+@import 'header/header';
+
+// import footer
+@import 'footer/footer';
+
+// import login
+@import 'login/login';
+
+// import error
+@import 'error-404/error-404';
+
+// import about us
+@import 'inner-pages/about-us/about-us';
+
+// import blog
+@import 'inner-pages/blog/blog';
+
+// import service
+@import 'inner-pages/service/service';
+
+// import gallery
+@import 'inner-pages/gallery/gallery';
+
+// import our agent
+@import 'inner-pages/our-agent/our-agent';
+
+// import agent single
+@import 'inner-pages/agent-single/agent-single';
+
+// import contact us
+@import 'inner-pages/contact-us/contact-us';
+
+// import faq
+@import 'inner-pages/faq/faq';
+
+// import home truck
+@import 'home-truck/home-truck';
+
+
+
+
+
+
+
+

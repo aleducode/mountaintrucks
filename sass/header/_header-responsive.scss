@@ -1,0 +1,82 @@
+@charset "UTF-8";
+/*-----------------------------------------------------------------------------------
+
+   Template Name: foxhub
+  Author: Webstrot
+  Version: 1.0.0
+*/
+
+@include for-max-767{
+    nav.logisticFullScreenOverlayMenu .menu-toggle {
+        position: absolute;
+        top: 20px;
+        right: 20px;
+    }
+    nav.logisticFullScreenOverlayMenu ul.menu {
+        width: 100%;
+    }
+    .search-input {
+        padding-right: 50px;
+    }
+    .search-input input {
+        font-size: 30px;
+    }
+
+    .icon-close {
+        top: 15px;
+        right: 15px;
+        font-size: 40px;
+    }
+    .search-input .search-input-inner {
+        gap: 50px;
+    }
+    .logisticHeader {
+        padding: 0;
+    }
+}
+
+@include for-max-575{
+    nav.logisticFullScreenOverlayMenu ul li {
+        cursor: pointer;
+        padding: 0;
+    }
+    nav.logisticFullScreenOverlayMenu ul.menu li a {
+        padding: 0;
+        font-size: 30px;
+    }
+    nav.logisticFullScreenOverlayMenu ul.menu {
+        gap: 10px;
+        padding: 0 15px;
+    }
+    nav.logisticFullScreenOverlayMenu ul.menu li a i {
+        font-size: 16px;
+    }
+    nav.logisticFullScreenOverlayMenu ul.menu li .submenu li a {
+        font-size: 20px;
+        position: relative;
+    }
+    nav.logisticFullScreenOverlayMenu ul.menu li a {
+        margin-bottom: 6px;
+    }
+    nav.logisticFullScreenOverlayMenu ul.menu li .submenu li a {
+        margin-bottom: 8px;
+    }
+    .search-input {
+        padding-right: 15px;
+        padding-left: 15px;
+    }
+    .search-input input {
+        font-size: 26px;
+    }
+    .search-input .search-input-inner .btn {
+        width: 150px;
+    }
+    .search-input input {
+        font-size: 22px;
+    }
+    .search-input .search-input-inner .btn {
+        width: 120px;
+        height: 40px;
+        font-size: 16px;
+    }
+}

@@ -1,0 +1,73 @@
+@charset "UTF-8";
+/*-----------------------------------------------------------------------------------
+
+   Template Name: foxhub
+  Author: Webstrot
+  Version: 1.0.0
+*/
+
+@include for-max-1399 {
+    .logisticAgentSingle .logisticAgentSingleInner .logisticAgentSingleContent span {
+        font-size: 25px;
+    }
+    .logisticAgentSingle .logisticAgentSingleInner .logisticAgentSingleContent .logisticAgentTbl tbody tr th {
+        font-size: 20px;
+    }
+    .logisticAgentSingle .logisticAgentSingleInner .logisticAgentSingleContent .logisticAgentHead h5 {
+        font-size: 40px;
+    }
+}
+@include for-max-1199 {
+    .logisticAgentSingleImg{
+        margin-bottom: 40px;
+    }
+}
+@include for-max-1199 {
+    .logisticAgentSingle .logisticAgentSingleInner .logisticAgentSingleContent .logisticAgentHead h5 {
+        font-size: 30px;
+    }
+    .logisticAgentSingle .logisticAgentSingleInner .logisticAgentSingleContent .logisticAgentHead small, .logisticAgentSingle .logisticAgentSingleInner .logisticAgentSingleContent p  {
+        font-size: 16px;
+    }
+
+}
+@include for-max-767 {
+    .logisticAgentSingle {
+        padding: 40px 0;
+    }
+    .logisticPersonalExperience {
+        padding: 20px 0;
+    }
+    .logisticAgentSingle .logisticAgentSingleInner .logisticAgentSingleContent span {
+        font-size: 22px;
+    }
+    .logisticAgentSingle .logisticAgentSingleInner .logisticAgentSingleContent .logisticAgentTbl tbody tr th {
+        font-size: 18px;
+    }
+    .logisticAgentSingle .logisticAgentSingleInner .logisticAgentSingleContent .logisticAgentTbl tbody tr td {
+        font-size: 16px;
+    }
+}
+
+@include for-max-575 {
+    .logisticAgentSingle .logisticAgentSingleInner .logisticAgentSingleContent .logisticAgentTbl tbody tr th, .logisticAgentSingle .logisticAgentSingleInner .logisticAgentSingleContent .logisticAgentTbl tbody tr td {
+        display: block;
+        padding: 4px 0;
+    }
+}
+
+@include for-max-450 {
+    .logisticAgentSingle .logisticAgentSingleInner .logisticAgentSingleContent .logisticAgentHead h5 {
+        font-size: 26px;
+    }
+    .logisticAgentSingle .logisticAgentSingleInner .logisticAgentSingleContent span {
+        font-size: 18px;
+    }
+    .logisticAgentSingle .logisticAgentSingleInner .logisticAgentSingleContent .logisticAgentHead small, .logisticAgentSingle .logisticAgentSingleInner .logisticAgentSingleContent p, .logisticAgentSingle .logisticAgentSingleInner .logisticAgentSingleContent .logisticAgentTbl tbody tr td, .logisticLeaveMessage .logisticLeaveMessageInner .logisticLeaveMessageForm .leaveMessageFrm .logisticFrmGroup label, .logisticLeaveMessage .logisticLeaveMessageInner .logisticLeaveMessageForm .leaveMessageFrm .logisticFrmGroup input::placeholder {
+        font-size: 14px;
+    }
+    .logisticAgentSingle .logisticAgentSingleInner .logisticAgentSingleContent .logisticAgentTbl tbody tr th {
+        font-size: 16px;
+    }
+}
+   

@@ -1,0 +1,168 @@
+@charset "UTF-8";
+/*-----------------------------------------------------------------------------------
+
+   Template Name: foxhub
+  Author: Webstrot
+  Version: 1.0.0
+*/
+
+@include for-max-1399 {
+    .logisticBlogSidebar .logisticBlogItem .logisticMiniBlog .logisticMiniBlogItem {
+        grid-template-columns: 100px 1fr;
+    }
+    .logisticBlogSidebar .logisticBlogItem .logisticBlogHead h4 {
+        font-size: 26px;
+    }
+    .logisticBlogSidebar .logisticBlogItem .logisticMiniBlog .logisticMiniBlogItem .logisticMiniBlogContant p {
+        font-size: 15px;
+    }
+    .logisticBlogSidebar .logisticBlogItem .logisticMiniBlog .logisticMiniBlogItem .logisticMiniBlogContant span {
+        font-size: 14px;
+    }
+    .logisticBlogSidebar .logisticBlogItem .logisticGalleryMini {
+        gap: 10px;
+    }
+    .logisticBlogSidebar .logisticBlogItem .logisticBlogTagsItems .logisticBlogTagsItem {
+        font-size: 16px;
+    }
+    .logisticComment .logisticCommentInner .logisticCommentItem .logisticCommentContent .logisticCommentContentHead h4 {
+        font-size: 26px;
+    }
+
+    .logisticComment .logisticCommentInner .logisticCommentItem .logisticCommentContent .logisticCommentContentHead {
+        display: flex;
+        align-items: self-start;
+        flex-direction: column;
+    }
+    .logisticComment .logisticCommentInner .logisticCommentItem .logisticCommentContent .logisticCommentPara p {
+        font-size: 16px;
+    }
+    .logisticBlogSidebar .logisticBlogItem .logisticMiniBlog .logisticMiniBlogItem {
+        grid-template-columns: 80px 1fr;
+    }
+    .logisticBlogSingle .logisticBlogThreeGridCard .logisticBlogThreeGridCardTxt p, .logisticCommonHead p {
+        font-size: 16px;
+    }
+    .logisticBlogSidebar .logisticBlogItem .logisticBlogDetails .table tr td {
+        font-size: 16px;
+        text-align: right;
+    }
+    .logisticBlogSidebar .logisticBlogItem .logisticBlogDetails .table tr th {
+        font-size: 18px;
+    }
+    .logisticBlogSidebar .logisticBlogItem .logisticBlogHead h4 {
+        font-size: 24px;
+    }
+    .logisticLetJoin .logisticLetJoinInner .logisticLetJoinRow {
+        gap: 20px;
+    }
+}
+@include for-max-991 {
+    .logisticComment .logisticCommentInner .logisticCommentItem .logisticCommentContent .logisticCommentContentHead h4 {
+        font-size: 22px;
+    }
+    .logisticBlogSingle .logisticBlogThreeGridCard .logisticBlogThreeGridCardTxt p {
+        font-size: 16px;
+    }
+    .logisticComment .logisticCommentInner .logisticCommentItem .logisticCommentContent .logisticCommentContentHead {
+        align-items: self-start;
+        gap: 5px;
+        flex-direction: column;
+    }
+    .logisticComment .logisticCommentInner .logisticCommentItem .logisticCommentContent .logisticCommentPara p {
+        font-size: 16px;
+    }
+    .logisticComment .logisticCommentInner .logisticCommentItem {
+        align-items: self-start;
+    }
+}
+
+@include for-max-767 {
+    .logisticBlogGrid .logisticBlogThreeGridCard .logisticBlogThreeGridCardTxt h5 a {
+        font-size: 20px;
+    }
+
+    .logisticBlogGrid .logisticBlogThreeGridCard .logisticBlogThreeGridCardTxt p {
+        font-size: 16px;
+    }
+    .logisticBlogGrid {
+        padding: 40px 0 0;
+    }
+    .logisticBlogGrid .logisticBlogThreeGridCard .logisticBlogThreeGridCardTxt a.linkBtn {
+        font-size: 16px;
+    }
+    .logisticBlogGrid .logisticBlogThreeGridCard .logisticBlogThreeGridCardTxt a.linkBtn img {
+        display: inline-block;
+        width: 18px;
+    }
+    .logisticLeaveMessage {
+        padding: 40px 0;
+    }
+    .logisticLetJoin .logisticLetJoinInner {
+        margin-top: 40px;
+    }
+    .logisticBlogSingle {
+        padding: 40px 0 0;
+    }
+}
+
+@include for-max-575 {
+    .logisticBlogGrid .logisticBlogThreeGridCard .logisticBlogThreeGridCardTxt h5 a {
+        font-size: 18px;
+    }
+
+    .logisticBlogGrid .logisticBlogThreeGridCard .logisticBlogThreeGridCardTxt p {
+        font-size: 14px;
+    }
+    .logisticBlogGrid .logisticBlogThreeGridCard .logisticBlogThreeGridCardTxt a.linkBtn {
+        font-size: 14px;
+    }
+    .logisticBlogGrid .logisticBlogThreeGridCard .logisticBlogThreeGridCardTxt a.linkBtn img {
+        width: 16px;
+    }
+    .logisticComment .logisticCommentInner .logisticCommentItem .logisticCommentContent .logisticCommentPara p {
+        font-size: 14px;
+    }
+    .logisticComment .logisticCommentInner .logisticCommentItem .logisticCommentContent .logisticCommentContentHead h4 {
+        font-size: 18px;
+    }
+    .logisticComment .logisticCommentInner .logisticCommentItem .logisticCommentImg img, .logisticComment .logisticCommentInner .logisticCommentItem .logisticCommentImg {
+        width: 100px;
+        height: 100px;
+    }
+    .logisticComment .logisticCommentInner .logisticCommentItem {
+        grid-template-columns: 100px 1fr;
+    }
+    .logisticComment .logisticCommentInner.logisticCommentGroup .logisticCommentLink a.logisticCommentBtn {
+        font-size: 16px;
+    }
+    .logisticBlogSingle .logisticBlogSingleGroup .logisticBlogSingleTags .logisticTagsList ul li a {
+        font-size: 12px;
+        padding: 8px 18px;
+    }
+    .logisticBlogSingle .logisticBlogSingleGroup .logisticBlogSingleTags .logisticTagsList ul {
+        gap: 20px 10px;
+    }
+    .logisticBlogSingle .logisticBlogSingleGroup .logisticBlogSingleTags {
+        align-items: self-start;
+        gap: 25px;
+        flex-direction: column;
+    }
+    .logisticBlogSingle .logisticBlogSingleGroup .logisticBlogSingleTags .logisticTagsHeading h5 {
+        font-size: 20px;
+    }
+    .logisticBlogSingle .logisticBlogThreeGridCard .logisticBlogThreeGridCardTxt p {
+        font-size: 14px;
+    }
+    .logisticComment .logisticCommentHead {
+        margin: 30px 0 40px;
+    }
+    .logisticBlogSingle .logisticBlogThreeGridCard .logisticBlogThreeGridCardTxt ul li span {
+        font-size: 14px;
+    }
+}
+@include for-max-450 {
+    .logisticComment .logisticCommentInner .logisticCommentItem {
+        grid-template-columns: 1fr;
+    }
+}

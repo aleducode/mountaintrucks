@@ -1,0 +1,337 @@
+@charset "UTF-8";
+/*-----------------------------------------------------------------------------------
+
+   Template Name: foxhub
+  Author: Webstrot
+  Version: 1.0.0
+*/
+
+/************ TABLE OF CONTENTS ***************
+
+  01. our product services
+  02. our process
+  03. our process slider
+  04. product services
+  05. service center
+  06. faq
+
+**********************************************/
+
+/*our product services*/
+.logisticProductServices{
+    padding: 80px 0;
+    .logisticProductServicesInner{
+        .logisticProductServiceCardGroup{
+            .row{
+                gap: 30px 0;
+            }
+            .logisticProductServicesCard{
+                margin-bottom: 30px;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                text-align: center;
+                border-radius: 50px;
+                border: 1px solid #FFF;
+                background: rgba(255, 255, 255, 0.05);
+                padding: 30px;
+                height: 100%;
+                transition: all 0.6s ease;
+                position: relative;
+                overflow: hidden;
+                &:after{
+                    content: '';
+                    position: absolute;
+                    width: 100%;
+                    height: 100%;
+                    top: 0;
+                    left: 0;
+                    transform: scale(0);
+                    transition: all 0.8s ease;
+                    border-radius: 50px;
+                }
+
+                .logisticProductServicesIcon{
+                    margin-bottom: 40px;
+                    position: relative;
+                    z-index: 1;
+                    span{
+                        width: 100px;
+                        height: 100px;
+                        border-radius: 25px;
+                        background: linear-gradient(90deg, #9194FB 0.23%, #B2AEFF 99.64%);
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        position: relative;
+                        &:after{
+                            content: '';
+                            position: absolute;
+                            width: 100%;
+                            height: 100%;
+                            top: 0;
+                            left: 0;
+                            transform: scale(0);
+                            transition: all 0.8s ease;
+                            border-radius: 25px;
+                        }
+                    }
+                }
+                .logisticProductServicesTxt{
+                    position: relative;
+                    z-index: 1;
+                    h4{
+                        color: $textWhite;
+                        font-family: $vigaFont;
+                        font-size: 22px;
+                        font-weight: $fw400;
+                        margin-bottom: 10px;
+                    }
+                    p{
+                        color: $textWhite;
+                        font-family: $varelaRoundFont;
+                        font-size: 18px;
+                        font-weight: $fw400;
+                        margin-bottom: 20px;
+                    }
+                    a{
+                        margin: 0 auto;
+                    }
+                }
+                &:hover{
+                    &:after{
+                        background: linear-gradient(90deg, #9194FB 0.23%, #B2AEFF 99.64%); 
+                        transform: scale(1.1);
+                    }
+                    .logisticProductServicesIcon{
+                        margin-bottom: 40px;
+                        span{
+                            &:after{
+                                background: linear-gradient(90deg, #111 0.23%, #111 99.64%);
+                                transform: scale(1.1);
+                            
+                            }
+                            img, svg{
+                                position: relative;
+                                z-index: 1;
+                            }
+                        }
+                    }
+                    .logisticProductServicesTxt{
+                        a.secondaryBtn{
+                            background: linear-gradient(90deg, #111 0.23%, #111 99.64%);
+                        }
+                    }
+                }
+            }
+        }
+        .logisticImage{
+            animation: card-shift 12s ease-in-out infinite;
+        }
+    }
+}
+/*our product services*/
+
+/*our process*/
+.logisticOurProcess{
+    .logisticOurProcessInner{
+        .logisticOurProcessGroup{
+            position: relative;
+            .logisticCommonHead{
+                margin-bottom: 40px;
+            }
+            .logisticOurProcessSlider{
+                .owlCarouselOurProcess{
+                    .logisticOurProcessCard{
+                        border-radius: 50px;
+                        position: relative;
+                        overflow: hidden;
+                        padding: 40px 30px;
+                        &:after{
+                            content: '';
+                            opacity: 0.05;
+                            background: linear-gradient(90deg, #9194FB 0.23%, #B2AEFF 99.64%);
+                            width: 100%;
+                            height: 100%;
+                            position: absolute;
+                            top: 0;
+                            left: 0;
+                        }
+                        span.logisticOurProcessNumber{
+                            font-family: $vigaFont;
+                            font-size: 150px;
+                            font-weight: 400;
+                            opacity: 0.5;
+                            background: linear-gradient(183deg, #FFF -298.57%, rgba(255, 255, 255, 0.00) 76.03%);
+                            background-clip: text;
+                            -webkit-background-clip: text;
+                            -webkit-text-fill-color: transparent;
+                        }
+                        h2{
+                            color: $textWhite;
+                            font-family: $vigaFont;
+                            font-size: 36px;
+                            font-weight: $fw400;
+                        }
+                        p{
+                            color: $textWhite;
+                            font-family: $varelaRoundFont;
+                            font-size: 18px;
+                            font-weight: $fw400;
+                        }
+                    }
+                }
+            }  
+        }
+    }
+}
+/*our process*/
+
+/*our process slider*/
+.owlCarouselBar{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    position: absolute;
+    bottom: 10px;
+    left: 0;
+    .owlCarouselNav{
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        a {
+            width: 80px;
+            height: 80px;
+            border: 1px solid #fff;
+            border-radius: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 30px;
+            color: #fff;
+        }
+    }
+
+    .owlCarouselDots {
+        .owl-dot{
+            width: 64px;
+            height: 5px;
+            border: 0;
+            opacity: 0.2;
+            background: #FFF;
+            &.active{
+                background: linear-gradient(90deg, #9194FB 0.23%, #B2AEFF 99.64%);
+                opacity: 1;
+            }
+        }
+    }
+}
+/*our process slider*/
+
+/* product services*/
+.logisticProductServices{
+    padding: 80px 0;
+    .logisticProductServicesInner{
+        .row{
+            align-items: center;
+        }
+        .logisticImage{
+            img{
+                width: 100%;
+            }
+        }
+    }
+}
+/* product services */
+
+.horizLine{
+    border-top: 1px solid #fff;
+}
+/*service center*/
+.logisticServiceCenter{
+    padding: 80px 0;
+    .logisticServiceCenterInner{
+        .logisticCommonHead{
+            margin-bottom: 40px;
+        }
+        .logisticServiceCenterBanner{
+            .logisticServiceBannerImg{
+                img{
+                    border-radius: 20px;
+                }
+            }
+        }
+    }
+}
+/*service center*/
+
+/*faq*/
+.logisticFaq{
+    padding: 0 0 80px;
+    .logisticFaqInner{
+        .logisticCommonHead{
+            margin-bottom: 40px;
+        }
+        .logisticFaqAccordion{
+            .card{
+                margin-bottom: 20px;
+                border-top: 1px solid #727272;
+                overflow: hidden;
+                .card-header{
+                    background-color: #080808;
+                    padding: 0;
+                    a.btn {
+                        padding: 16px 40px 16px 16px;
+                        display: inline-block;
+                        width: 100%;
+                        text-align: left;
+                        background-color: #080808;
+                        color: #fff;
+                        border: 0;
+                        position: relative;
+                        font-family: $vigaFont;
+                        font-size: 24px;
+                        font-weight: 400;
+                        &:focus{
+                            border: 0;
+                        }
+                        &:before{
+                            position: absolute;
+                            transform: translateY(-50%);
+                            top: 50%;
+                            right: 10px;
+                            display: inline-block;
+                            font-family: 'FontAwesome';
+                        }
+                        &[aria-expanded="false"]{
+                            &:before{
+                                content: '\f067';
+                            }
+                        }
+                        &[aria-expanded="true"]{
+                            &:before{
+                                content: "\f068";
+                            } 
+                        }
+                    }
+                }
+                .card-body{
+                    background-color: #080808;
+                    color: #fff;
+                    border-top: 1px solid #727272;
+                    font-family: $varelaRoundFont;
+                    font-size: 18px;
+                    font-weight: 400;
+                }
+            }
+        }
+    }
+}
+/*faq*/
+
+
+
+
+
+

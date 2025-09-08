@@ -1,0 +1,60 @@
+@charset "UTF-8";
+/*-----------------------------------------------------------------------------------
+
+   Template Name: foxhub
+  Author: Webstrot
+  Version: 1.0.0
+*/
+
+@include for-max-1199 {
+    .logisticContactDetails .logisticCapabilitiesCardGroup .logisticCapabilitiesCard h4 {
+        font-size: 28px;
+    }
+    
+    .logisticFaqSec {
+        padding: 80px 0;
+    }
+
+    .logisticContactDetails .logisticCapabilitiesCardGroup .logisticCapabilitiesCard {
+        margin-bottom: 20px;
+    }
+}
+
+@include for-max-991 {
+    .logisticContactDetails {
+        padding: 0px 0 0px;
+    }
+    .logisticFaqSec .logisticFaqAccordion #accordion .logisticShipAccordionCard .card .card-body p {
+        font-size: 16px;
+    }
+}
+
+
+@include for-max-767 {
+    .logisticFaqSec {
+        padding: 40px 0;
+    }
+    .logisticFaqSec .logisticFaqAccordion #accordion .logisticShipAccordionCard .card .card-header a {
+        font-size: 18px;
+    }
+    .logisticFaqSec .logisticFaqAccordion #accordion .logisticShipAccordionCard .card .card-header a {
+        padding-right: 20px;
+    }
+}
+
+@include for-max-575 {
+    .logisticFaqSec .logisticFaqAccordion #accordion .logisticShipAccordionCard .card .card-header a {
+        font-size: 16px;
+    }
+
+    .logisticContactDetails .logisticCapabilitiesCardGroup .logisticCapabilitiesCard h4 {
+        font-size: 24px;
+    }
+
+    .logisticContactDetails .logisticCapabilitiesCardGroup .logisticCapabilitiesCard a {
+        font-size: 16px;
+    }
+    .logisticFaqSec .logisticFaqAccordion #accordion .logisticShipAccordionCard .card .card-body p {
+        font-size: 14px;
+    }
+}

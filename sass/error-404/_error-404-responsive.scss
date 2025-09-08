@@ -1,0 +1,92 @@
+@charset "UTF-8";
+/*-----------------------------------------------------------------------------------
+
+   Template Name: foxhub
+  Author: Webstrot
+  Version: 1.0.0
+*/
+
+@include for-max-991 {
+    .logisticError .logisticErrorInner .logisticErrorContent img {
+        width: 400px;
+    }
+    .logisticError .logisticErrorInner .logisticErrorImg .logisticErrorImgGroup .logisticErrorImgInner.logisticErrorImg1 {
+        left: -40px;
+    }
+    .logisticError .logisticErrorInner .logisticErrorImg .logisticErrorImgGroup .logisticErrorImgInner.logisticErrorImg2 {
+        top: 130px;
+        right: -24px;
+    }
+    .logisticError .logisticErrorInner .logisticErrorImg .logisticErrorImgGroup .logisticErrorImgInner.logisticErrorImg3 {
+        top: 190px;
+        right: -100px;
+    }
+}
+@include for-max-767 {
+    .logisticError .logisticErrorInner .logisticErrorImg .logisticErrorImgGroup .logisticErrorImgInner img {
+        width: 60%;
+    }
+    .logisticError .logisticErrorInner .logisticErrorImg .logisticErrorImgGroup .logisticErrorImgInner.logisticErrorImg3 {
+        right: -25px;
+    }
+    .logisticError .logisticErrorInner .logisticErrorImg .logisticErrorImgGroup .logisticErrorImgInner.logisticErrorImg1 {
+        left: -10px;
+    }
+    .logisticError .logisticErrorInner .logisticErrorContent {
+        gap: 20px;
+    }
+}
+@include for-max-575 {
+    .logisticError .logisticErrorInner {
+        width: 100%;
+    }
+    .logisticError .logisticErrorInner .logisticErrorImg .logisticErrorImgGroup .logisticErrorImgInner img {
+        width: 120px;
+    }
+    .logisticError .logisticErrorInner .logisticErrorImg .logisticErrorImgGroup .logisticErrorImgInner.logisticErrorImg2 {
+        top: 220px;
+        right: 31px;
+    }
+    .logisticError .logisticErrorInner .logisticErrorImg .logisticErrorImgGroup .logisticErrorImgInner.logisticErrorImg3 {
+        top: 242px;
+        right: -2px;
+        img{
+            width: 80px;
+        }
+    }
+    .logisticError .logisticErrorInner .logisticErrorImg .logisticErrorImgGroup .logisticErrorImgInner.logisticErrorImg1 {
+        left: -15px;
+        top: 80px;
+    }
+    .logisticError .logisticErrorInner .logisticErrorContent p {
+        font-size: 16px;
+    }
+}
+
+@include for-max-450 {
+    .logisticError .logisticErrorInner .logisticErrorContent img {
+        width: 350px;
+    }
+    .logisticError .logisticErrorInner .logisticErrorImg .logisticErrorImgGroup .logisticErrorImgInner.logisticErrorImg1 {
+        left: 0;
+        top: 139px;
+    }
+    .logisticError .logisticErrorInner .logisticErrorImg .logisticErrorImgGroup .logisticErrorImgInner.logisticErrorImg2 {
+        top: 148px;
+        right: 2px;
+    }
+    .logisticError .logisticErrorInner .logisticErrorImg .logisticErrorImgGroup .logisticErrorImgInner img {
+        width: 80px;
+    }
+    .logisticError .logisticErrorInner .logisticErrorImg .logisticErrorImgGroup .logisticErrorImgInner.logisticErrorImg3 {
+        top: 343px;
+        right: unset;
+        left: 0px;
+    }
+    .logisticError .logisticErrorInner .logisticErrorContent img {
+        width: 250px;
+    }
+    .logisticError .logisticErrorInner .logisticErrorImg .logisticErrorImgGroup .logisticErrorImgInner.logisticErrorImg3 img {
+        width: 50px;
+    }
+}

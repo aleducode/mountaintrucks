@@ -1,0 +1,859 @@
+@charset "UTF-8";
+/*-----------------------------------------------------------------------------------
+
+   Template Name: foxhub
+  Author: Webstrot
+  Version: 1.0.0
+*/
+
+// blog grid css start
+.logisticBlogGrid {
+    padding: 80px 0 40px;
+
+    .logisticBlogThreeGridCard {
+        border-radius: 20px;
+        padding: 20px;
+        margin-bottom: 30px;
+        border: 1px solid #ffffff30;
+
+        &:hover {
+            .logisticBlogThreeGridCardImg {
+                a {
+                    img {
+                        transform: scale(1.1);
+                    }
+                }
+            }
+        }
+
+        .logisticBlogThreeGridCardImg {
+            margin-bottom: 20px;
+            overflow: hidden;
+            border-radius: 20px;
+            transition: all 0.4s ease;
+
+            a {
+                display: inline-block;
+
+                img {
+                    border-radius: 20px;
+                    width: 100%;
+                    transition: all 0.4s ease;
+                    border-radius: 20px;
+                }
+            }
+        }
+
+        .logisticBlogThreeGridCardTxt {
+            span {
+                color: $textWhite;
+                font-family: $robotoFont;
+                font-size: 16px;
+                font-weight: 400;
+                margin-bottom: 10px;
+                display: flex;
+                align-items: center;
+                gap: 4px;
+            }
+
+            h5 {
+                color: $textWhite;
+                font-family: $vigaFont;
+                font-size: 22px;
+                font-weight: $fw400;
+
+                a {
+                    color: $textWhite;
+                    font-family: $vigaFont;
+                    font-size: 22px;
+                    font-weight: $fw400;
+                }
+            }
+
+            p {
+                color: $textWhite;
+                font-family: $varelaRoundFont;
+                font-size: 18px;
+                font-weight: $fw400;
+            }
+
+            a.linkBtn {
+                color: $textWhite;
+                font-family: $vigaFont;
+                font-size: 20px;
+                font-weight: $fw400;
+
+                svg {
+                    width: 20;
+                    height: 20px;
+
+                    path {
+                        fill: #fff;
+                    }
+                }
+
+                // &:hover{
+                //     svg{
+                //         path{
+                //             fill: #fff;
+                //         }
+                //     }
+                // }
+                img.arrow-icon2 {
+                    display: none;
+                }
+            }
+        }
+
+        &:hover {
+            .logisticBlogThreeGridCardTxt {
+
+                span,
+                h5 a,
+                p,
+                a {
+                    color: $textWhite;
+                    transition: all 0.6s ease;
+                }
+
+                a.linkBtn {
+                    img.arrow-icon2 {
+                        display: inline-block;
+                    }
+
+                    img.arrow-icon1 {
+                        display: none;
+                    }
+                }
+            }
+        }
+    }
+}
+
+.logisticPagination {
+    padding: 0 0 80px;
+
+    .pagination {
+        justify-content: center;
+        border: 0;
+        --bs-pagination-bg: unset;
+        --bs-pagination-border-color: unset;
+
+        li {
+            a {
+                color: $textClr2;
+                font-family: $varelaRoundFont;
+                font-size: 18px;
+                font-weight: $fw400;
+                background-color: #fff;
+
+                &:focus {
+                    box-shadow: unset;
+                }
+
+                &:hover {
+                    color: $textWhite;
+                    background-color: rgba(118, 115, 253, 0.98);
+                }
+            }
+        }
+    }
+}
+
+// blog grid css end
+
+
+// blog single css start
+.logisticBlogSingle {
+    padding: 80px 0 0;
+
+    .logisticBlogThreeGridCard {
+        margin-bottom: 40px;
+
+        .logisticBlogThreeGridCardImg {
+            margin-bottom: 40px;
+            overflow: hidden;
+            transition: all 0.4s ease;
+
+            a {
+                display: inline-block;
+
+                img {
+                    border-radius: 20px;
+                    width: 100%;
+                }
+            }
+        }
+
+        .logisticBlogThreeGridCardTxt {
+            ul {
+                display: flex;
+                padding: 0;
+                margin: 0 0 20px 0;
+                gap: 20px;
+                align-items: center;
+                list-style: none;
+
+                li {
+                    span {
+                        color: $textClr3;
+                        font-family: $robotoFont;
+                        font-size: 16px;
+                        font-weight: 400;
+                        margin-bottom: 10px;
+                        display: flex;
+                        align-items: center;
+                        gap: 4px;
+
+                        img {
+                            margin-right: 5px;
+                        }
+                    }
+                }
+            }
+
+            h5 {
+                color: $textWhite;
+                font-family: $vigaFont;
+                font-size: 22px;
+                font-weight: $fw400;
+            }
+
+            p {
+                color: $textWhite;
+                font-family: $varelaRoundFont;
+                font-size: 18px;
+                font-weight: $fw400;
+            }
+        }
+    }
+
+    hr.logisticHoriz {
+        border-color: #8b8585;
+    }
+
+    .logisticBlogSingleGroup {
+        margin-top: 40px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        .logisticBlogSingleTags {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+
+            .logisticTagsHeading {
+                h5 {
+                    color: $textWhite;
+                    font-family: $vigaFont;
+                    font-size: 22px;
+                    font-weight: $fw400;
+                }
+            }
+
+            .logisticTagsList {
+                ul {
+                    margin: 0;
+                    padding: 0;
+                    list-style: none;
+                    display: flex;
+                    align-items: center;
+                    gap: 15px;
+                    flex-wrap: wrap;
+
+                    li {
+                        a {
+                            border-radius: 50px;
+                            background: linear-gradient(90deg, #9194FB 0.23%, #B2AEFF 99.64%);
+                            box-shadow: 10px 10px 20px 0px rgba(17, 17, 17, 0.10);
+                            color: $textWhite;
+                            font-family: $varelaRoundFont;
+                            font-size: 16px;
+                            font-weight: $fw400;
+                            padding: 10px 20px;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .logisticBlogShare {
+        ul {
+            gap: 10px;
+
+            li {
+                a {
+                    color: #FFF;
+                    font-size: 20px;
+                    font-weight: $fw400;
+                    padding: 0;
+                    width: 50px;
+                    height: 50px;
+                    border: double 1px transparent;
+                    border-radius: 50%;
+                    background-image: linear-gradient(80deg, #FF2189 13.83%, #43DCFF 70.07%);
+                    background-origin: border-box;
+                    background-clip: content-box, border-box;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.19), 0 6px 6px rgba(0, 0, 0, 0.23);
+
+                    i.fa {
+                        transition: all 0.4s ease;
+                    }
+
+                    &:hover {
+                        i.fa {
+                            transform: rotate(360deg);
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+}
+
+// blog single css end
+
+
+.logisticComment {
+    .logisticCommentInner {
+        margin-top: 40px;
+
+        .logisticCommentItem {
+            display: grid;
+            grid-template-columns: 120px 1fr;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+            border: 1px solid #ffffff30;
+            padding: 20px;
+            border-radius: 30px;
+
+            .logisticCommentImg {
+                width: 120px;
+                height: 120px;
+                border-radius: 100%;
+                overflow: hidden;
+
+                img {
+                    width: 120px;
+                    height: 120px;
+                    border-radius: 100%;
+                    object-fit: cover;
+                }
+            }
+
+            .logisticCommentContent {
+                .logisticCommentContentHead {
+                    display: flex;
+                    align-items: center;
+                    gap: 10px;
+                    margin-bottom: 10px;
+
+                    h4 {
+                        color: $textWhite;
+                        font-family: $vigaFont;
+                        font-size: 32px;
+                        font-weight: $fw400;
+                        margin-bottom: 0;
+                    }
+
+                    small {
+                        display: flex;
+                        align-items: center;
+                        gap: 6px;
+                        color: $textWhite;
+
+                        span {
+                            width: 8px;
+                            height: 8px;
+                            display: inline-block;
+                            border-radius: 50px;
+                        }
+
+                        .logisticOnlineGreen {
+                            background-color: #00FF19;
+                        }
+
+                        .logisticOnlineGray {
+                            background-color: #888;
+                        }
+                    }
+                }
+
+                .logisticCommentPara {
+                    p {
+                        color: #FFF;
+                        font-family: $varelaRoundFont;
+                        font-size: 18px;
+                        font-weight: $fw400;
+                        margin-bottom: 0;
+                    }
+                }
+            }
+        }
+
+        &.logisticCommentGroup {
+            .logisticCommentItem {
+                border: 0;
+                border-bottom: 1px solid #ffffff30;
+                padding: 20px;
+                border-radius: 0px;
+            }
+
+            .logisticCommentLink {
+                text-align: right;
+                margin-top: 10px;
+
+                a.logisticCommentBtn {
+                    color: #999;
+                    font-family: $vigaFont;
+                    font-size: 18px;
+                    font-weight: $fw400;
+
+                    &:hover {
+                        color: #7370f9;
+                    }
+                }
+            }
+        }
+    }
+
+    .logisticCommentHead {
+        margin: 30px 0 60px;
+    }
+}
+
+
+.logisticLeaveMessage {
+    padding: 80px 0;
+
+    .logisticLeaveMessageInner {
+        .logisticCommonHead {
+            margin-bottom: 40px;
+        }
+
+        .logisticLeaveMessageForm {
+            .leaveMessageFrm {
+                width: 100%;
+                display: flex;
+                flex-direction: column;
+                gap: 20px;
+
+                .row {
+                    gap: 20px 0;
+                }
+
+                .logisticFrmGroup {
+                    label {
+                        color: #FFF;
+                        font-family: $varelaRoundFont;
+                        font-size: 16px;
+                        font-weight: 400;
+                    }
+
+                    .input-group {
+                        position: relative;
+
+                        &:before {
+                            content: "";
+                            position: absolute;
+                            inset: 0;
+                            border-radius: 6px;
+                            padding: 1px;
+                            background: linear-gradient(80deg, #FF2189 13.83%, #43DCFF 70.07%);
+                            -webkit-mask:
+                                linear-gradient(#fff 0 0) content-box,
+                                linear-gradient(#fff 0 0);
+                            -webkit-mask-composite: xor;
+                            mask-composite: exclude;
+                            animation: animatedgradient 3s ease alternate infinite;
+                            background-size: 300% 300%;
+                            z-index: -1;
+                        }
+
+                        .form-control {
+                            color: #fff;
+                            border: 0;
+                            background: rgba(255, 255, 255, 0.10);
+                        }
+
+                        input {
+                            height: 50px;
+                        }
+
+                        .input-group-text {
+                            background-color: transparent;
+                            border: 0;
+
+                            img {
+                                width: 20px;
+                                object-fit: contain;
+                            }
+                        }
+                    }
+                }
+
+                .logisticFrmTeamGroup {
+                    display: flex;
+                    justify-content: space-between;
+                    gap: 10px;
+
+                    .logisticRemember {
+                        .form-check {
+                            .form-check-label {
+                                color: $textWhite;
+                                font-family: $varelaRoundFont;
+                                font-size: 12px;
+                                font-weight: 400;
+
+                                .frmCheckLabel {
+                                    display: inline-block;
+                                    position: relative;
+                                    width: 14px;
+                                    height: 14px;
+                                    left: -20px;
+                                    top: 3px;
+
+                                    &:before {
+                                        content: "";
+                                        position: absolute;
+                                        inset: 0;
+                                        border-radius: 2px;
+                                        padding: 1px;
+                                        background: linear-gradient(80deg, #FF2189 13.83%, #43DCFF 70.07%);
+                                        -webkit-mask:
+                                            linear-gradient(#fff 0 0) content-box,
+                                            linear-gradient(#fff 0 0);
+                                        -webkit-mask-composite: xor;
+                                        mask-composite: exclude;
+                                        animation: animatedgradient 3s ease alternate infinite;
+                                        background-size: 300% 300%;
+                                        z-index: -1;
+                                    }
+
+                                    .form-check-input {
+                                        background-color: transparent;
+                                        border: 0;
+                                        position: absolute;
+                                        left: 19px;
+                                        top: -2px;
+                                    }
+                                }
+
+                                .rememberTxt {
+                                    display: inline;
+                                    position: relative;
+                                    left: -15px;
+                                }
+
+                            }
+                        }
+                    }
+
+                    .logisticForgotPassword {
+                        .logisticForgotPasswordLink {
+                            color: $textWhite;
+                            font-family: $varelaRoundFont;
+                            font-size: 12px;
+                            font-weight: 400;
+                        }
+                    }
+                }
+
+                .logisticLoginBtn {
+                    .btn {
+                        width: 100%;
+                        border-radius: 6px;
+                        background: linear-gradient(90deg, #9194FB 0.23%, #B2AEFF 99.64%);
+                        color: $textWhite;
+                        font-family: $varelaRoundFont;
+                        font-size: 16px;
+                        font-weight: 400;
+                        height: 50px;
+                    }
+                }
+
+                .logisticOr {
+                    text-align: center;
+                    margin: 10px 0;
+
+                    span {
+                        color: $textWhite;
+                        font-family: $varelaRoundFont;
+                        font-size: 16px;
+                        font-weight: 400;
+                    }
+                }
+
+                .logisticLoginSocialIcon {
+                    ul {
+                        margin: 0;
+                        padding: 0;
+                        list-style: none;
+                        display: flex;
+                        align-items: center;
+                        gap: 20px;
+                        justify-content: center;
+
+                        li {
+                            a {
+                                width: 60px;
+                                height: 60px;
+                                background-color: #fff;
+                                display: flex;
+                                align-items: center;
+                                justify-content: center;
+                                border-radius: 50px;
+                                padding: 10px;
+
+                                img {
+                                    transition: all 0.4s ease;
+                                }
+
+                                &:hover {
+                                    img {
+                                        transform: scale(1.1) rotate(360deg);
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+
+                .accountSignUp {
+                    text-align: center;
+                    margin-top: 10px;
+
+                    p {
+                        color: #FFF;
+                        font-family: $varelaRoundFont;
+                        font-size: 16px;
+                        font-weight: 400;
+
+                        a {
+                            color: #9194FB;
+
+                            &:hover {
+                                text-decoration: underline;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+/* slidebar css*/
+
+.logisticBlogSidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    .logisticBlogItem {
+        border: 1px solid #ffffff30;
+        padding: 40px 20px;
+        border-radius: 20px;
+
+        .logisticBlogSearch {
+            .input-group {
+                background-color: #111;
+                padding: 0 10px;
+                border-radius: 10px;
+
+                input,
+                button {
+                    background-color: transparent;
+                    border: 0;
+                    height: 60px;
+                }
+
+                input {
+                    color: #fff;
+                }
+            }
+        }
+
+        .logisticBlogHead {
+            margin-bottom: 20px;
+
+            h4 {
+                font-size: 36px;
+                color: $textWhite;
+                font-weight: 400;
+                font-family: $vigaFont;
+            }
+        }
+
+        .logisticBlogDetails {
+            .table {
+                tr {
+                    th {
+                        color: $textWhite;
+                        font-size: 22px;
+                        font-weight: 500;
+                        font-family: $vigaFont;
+                        display: flex;
+                        align-items: center;
+                        gap: 10px;
+                        a{
+                            color: $textWhite;
+                        }
+                        .fa{
+                            font-size: 8px;
+                        }
+                    }
+
+                    td {
+                        color: $textWhite;
+                        font-size: 18px;
+                        font-weight: 400;
+                        font-family: $varelaRoundFont;
+                        a{
+                            color: $textWhite;
+                        }
+                    }
+                }
+            }
+        }
+
+        .logisticMiniBlog {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+
+            .logisticMiniBlogItem {
+                display: grid;
+                grid-template-columns: 150px 1fr;
+                gap: 20px;
+
+                .logisticMiniBlogImg {
+                    border-radius: 10px;
+                    transition: all 0.4s ease;
+                    overflow: hidden;
+
+                    img {
+                        border-radius: 10px;
+                        transition: all 0.4s ease;
+                    }
+                }
+
+                .logisticMiniBlogContant {
+                    p {
+                        font-family: $varelaRoundFont;
+                        font-size: 18px;
+                        font-weight: 400;
+                        color: $textWhite;
+                    }
+
+                    span {
+                        font-family: $robotoFont;
+                        font-size: 18px;
+                        font-weight: 400;
+                        color: #909090;
+                    }
+                }
+
+                &:hover {
+                    .logisticMiniBlogImg {
+                        img {
+                            transform: scale(1.1);
+                        }
+                    }
+                }
+            }
+        }
+
+        .logisticGalleryMini {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+
+            .logisticGalleryMiniItem {
+                border-radius: 10px;
+                overflow: hidden;
+
+                a {
+                    transition: all 0.4s ease;
+
+                    img {
+                        border-radius: 10px;
+                        transition: all 0.4s ease;
+                    }
+
+                    &:hover {
+                        img {
+                            transform: scale(1.1);
+                        }
+                    }
+                }
+            }
+        }
+
+        .logisticBlogTagsItems {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+
+            .logisticBlogTagsItem {
+                border-radius: 50px;
+                font-family: $varelaRoundFont;
+                font-size: 18px;
+                font-weight: 400;
+                color: $textWhite;
+                padding: 6px 25px;
+                background: linear-gradient(90deg, #9194FB 0.23%, #B2AEFF 99.64%);
+            }
+        }
+    }
+}
+
+.logisticPagination{
+    .pagination{
+        gap: 10px;
+        li{
+            a{
+                background: transparent;
+                border: 1px solid #7373ed;
+                border-radius: 50px;
+                color: #fff;
+                width: 50px;
+                height: 50px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+            &:first-child{
+                .page-link {
+                    border-top-left-radius: 50px;
+                    border-bottom-left-radius: 50px;
+                }
+            }
+            &:last-child{
+                .page-link {
+                    border-top-right-radius: 50px;
+                    border-bottom-right-radius: 50px;
+                }
+            }
+            &.active{
+                .page-link {
+                    background: #7373ed;
+                }
+            }
+        }
+    }
+}
+
+
+
+
+
+

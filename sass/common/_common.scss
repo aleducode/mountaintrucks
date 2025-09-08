@@ -1,0 +1,541 @@
+
+@charset "UTF-8";
+/*-----------------------------------------------------------------------------------
+
+   Template Name: foxhub
+  Author: Webstrot
+  Version: 1.0.0
+*/
+
+/************ TABLE OF CONTENTS ***************
+
+  01. font-face
+  02. other color
+  03. Bg color
+  04. btn color
+  05. border color
+  06. font family
+  07. font weight
+  08. typography
+  10. link
+  11. primary button
+  12. secondary button
+  13. button 01
+  14. button 02
+  15. button 03
+  16. loader css
+
+**********************************************/
+
+input:focus, .form-control:focus, button:focus, .btn:focus, .form-check-input:focus{
+	box-shadow: unset;
+}
+
+
+/* font-face */
+@font-face {
+	font-family: 'Material Icons';
+	font-style: normal;
+	font-weight: 400;
+	src: url(https://fonts.gstatic.com/s/materialicons/v140/flUhRq6tzZclQEJ-Vdg-IuiaDsNc.woff2) format('woff2');
+  }  
+  
+  .material-icons {
+	font-family: 'Material Icons';
+	font-weight: normal;
+	font-style: normal;
+	font-size: 24px;
+	line-height: 1;
+	letter-spacing: normal;
+	text-transform: none;
+	display: inline-block;
+	white-space: nowrap;
+	word-wrap: normal;
+	direction: ltr;
+	-webkit-font-feature-settings: 'liga';
+	-webkit-font-smoothing: antialiased;
+  }
+
+
+// other color
+$gradientOne: linear-gradient(80deg, #FF2189 13.83%, #43DCFF 70.07%);
+$clr1: #080808;
+$clr2: #111;
+$clr3: #888888;
+$clr4: #9194FB;
+$white:#fff;
+
+// text color
+$textGradientOne: linear-gradient(80deg, #FF2189 13.83%, #43DCFF 70.07%);
+$textClr1: #080808;
+$textClr2: #111;
+$textClr3: #888888;
+$textClr4: #9194FB;
+$textWhite:#fff;
+
+// Bg color
+$bgGradientOne: linear-gradient(80deg, #FF2189 13.83%, #43DCFF 70.07%);
+$bgClr1: #080808;
+$bgClr2: #111;
+$bgClr3: #888888;
+$bgWhite:#fff;
+
+// btn color
+$btnGradientOne: linear-gradient(80deg, #FF2189 13.83%, #43DCFF 70.07%);
+$btnClr1: #080808;
+$btnClr2: #111;
+$btnClr3: #888888;
+$btnClr4: #9194FB;
+$btnWhite:#fff;
+
+// border color
+$borderGradientOne: linear-gradient(80deg, #FF2189 13.83%, #43DCFF 70.07%);
+$borderClr1: #080808;
+$borderClr2: #111;
+$borderClr3: #888888;
+$borderClr4: #9194FB;
+$borderWhite:#fff;
+
+
+// font family
+$varelaRoundFont: 'Varela Round', sans-serif;
+$vigaFont: 'Viga', sans-serif;
+$robotoFont: 'Roboto', sans-serif;
+
+// font weight
+$fw100: 100;
+$fw200: 200;
+$fw300: 300;
+$fw400: 400;
+$fw500: 500;
+$fw600: 600;
+$fw700: 700;
+$fw800: 800;
+$fw900: 900;
+
+//link
+a {
+	text-decoration: none;
+}
+//link
+
+body {
+	background-color: $bgClr1;
+}
+
+
+.customBtn {
+	display: flex;
+	align-items: center;
+}
+
+/*typography*/
+h1 {
+    font-size: 60px;
+}
+
+h2 {
+    font-size: 46px;
+}
+
+h3{
+	font-size: 46px;
+}
+
+h4{
+	font-size: 36px;
+}
+
+h5{
+	font-size: 26px;
+}
+
+h6{
+	font-size: 18px;
+}
+
+p{
+	font-size: 16px;
+}
+/*typography*/
+
+// button 01
+.gradientbtn {
+	position: relative;
+	color: #fff;
+	font-size: 16px;
+	font-weight: $fw400;
+	font-family: $varelaRoundFont;
+	background: linear-gradient(to right, #FF2189 0%, #43DCFF 100%);
+	-webkit-background-clip: text;
+	-webkit-text-fill-color: transparent;
+	padding: 10px 30px;
+
+	&.btnWidth{
+		width: 160px;
+		height: 50px;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+	}
+	&::before {
+		content: "";
+		position: absolute;
+		inset: 0;
+		border-radius: 50px;
+		padding: 1px;
+		background: linear-gradient(80deg, #FF2189 13.83%, #43DCFF 70.07%);
+		-webkit-mask:
+			linear-gradient(#fff 0 0) content-box,
+			linear-gradient(#fff 0 0);
+		-webkit-mask-composite: xor;
+		mask-composite: exclude;
+		animation: animatedgradient 3s ease alternate infinite;
+		background-size: 300% 300%;
+	}
+}
+// button 01
+
+
+
+// button 02
+.logisticShipBtn{
+	border-radius: 6px;
+	background: linear-gradient(95deg, #FFD3A1 0.58%, #FF0059 100%);
+	width: 168px;
+	height: 50px;
+	color: $textWhite;
+	font-family: $varelaRoundFont;
+	font-size: 16px;
+	font-weight: $fw400;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	overflow: hidden;
+	position: relative;
+	border: 0;
+	transition: all 0.6s ease;
+
+	span {
+		position: relative;
+		pointer-events: none;
+		color: $textWhite;
+		font-family: $varelaRoundFont;
+		font-size: 16px;
+		font-weight: $fw400;
+	  }
+	  &:hover{
+		color: $textWhite;
+		background: linear-gradient(95deg, #FF0059 0.58%, #FFD3A1  100%);
+	  }
+}
+
+@keyframes animatedgradient {
+	0% {
+		background-position: 0% 50%;
+	}
+
+	50% {
+		background-position: 100% 50%;
+	}
+
+	100% {
+		background-position: 0% 50%;
+	}
+}
+// button 02
+
+// button 03
+.gradientbtn1{
+	background-image: linear-gradient(80deg, #FF2189 13.83%, #43DCFF 70.07%);
+    border: 0;
+    border-radius: 50px;
+    font-size: 18px;
+    font-weight: 400;
+    padding: 14px 30px;
+    color: #fff;
+    transition: all 0.4s ease;
+    animation: animatedgradient1 3s ease alternate infinite;
+    background-size: 300% 300%;
+	width: 200px;
+	&:hover{
+		color: #fff;
+		background-image: linear-gradient(80deg, #43DCFF 13.83%, #FF2189 70.07%);
+		transition: all 0.4s ease;
+	}
+}
+@keyframes animatedgradient1 {
+	0% {
+		background-position: 0% 50%;
+	}
+
+	50% {
+		background-position: 100% 50%;
+	}
+
+	100% {
+		background-position: 0% 50%;
+	}
+}
+// button 03
+
+
+// Gradient btn css
+.gradientbtn1, .secondaryBtn, .primaryBtn {
+	background-image: linear-gradient(80deg, #FF2189 13.83%, #9194FB 70.07%);
+	border: 0;
+	border-radius: 50px;
+	font-size: 18px;
+	font-weight: 400;
+	padding: 14px 30px;
+	color: #fff;
+	transition: all 0.6s ease;
+	animation: animatedgradient1 3s ease alternate infinite;
+	background-size: 300% 300%;
+	width: 200px;
+  }
+  
+  .gradientbtn1:hover, .secondaryBtn:hover, .primaryBtn:hover {
+	color: #fff;
+	background-image: linear-gradient(80deg, #9194FB 13.83%, #FF2189 70.07%);
+	transition: all 0.6s ease;
+  }
+  
+  .gradientbtn1:focus, .secondaryBtn:focus, .primaryBtn:focus {
+	color: #fff;
+  }
+  
+  @keyframes animatedgradient1 {
+	0% {
+	  background-position: 0% 50%;
+	}
+  
+	50% {
+	  background-position: 100% 50%;
+	}
+  
+	100% {
+	  background-position: 0% 50%;
+	}
+  }
+// Gradient btn css
+
+
+
+
+// loader css
+
+.logisticLoader{
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    z-index: 999999;
+    background: #111;
+}
+
+.bg-cirle {
+	position: absolute;
+	width: 218px;
+	height: 218px;
+	stroke-width: 1px;
+	fill: rgb(0, 0, 0);
+	stroke: none;
+	left: 0px;
+	top: 0px;
+  }
+  .main-container {
+	position: absolute;
+	height: 218px;
+	width: 219px;
+	transform-origin: 109.5px 109px 0px;
+	top: 50%;
+	transform-style: preserve-3d;
+	left: 50%;
+	transform: translate3d(-109px, -109px, 0px);
+	clip-path: circle(50% at 50% 50%);
+	overflow: hidden;
+  }
+  @keyframes airplane-r2-animation-keyframes {
+	0% {
+	  transform: translate3d(-104px, 147px, 0px);
+	  animation-timing-function: linear;
+	}
+	63.1579% {
+	  transform: translate3d(-104px, 147px, 0px);
+	  animation-timing-function: linear;
+	}
+	100% {
+	  transform: translate3d(0px, 0px, 0px);
+	  animation-timing-function: linear;
+	}
+  }
+  #main-container .airplane-r2-animation {
+	animation: airplane-r2-animation-keyframes 1.9s linear 0s infinite normal forwards running;
+  }
+  .aeroplane {
+	height: 102px;
+	left: 56px;
+	top: 61px;
+	width: 101px;
+	transform-origin: 50.4999px 51.0274px 0px;
+	transform-style: preserve-3d;
+  }
+  @keyframes airplane-r1-animation-keyframes {
+	0% {
+	  transform: translate3d(0px, 0px, 0px);
+	  animation-timing-function: linear;
+	}
+	63.1684% {
+	  transform: translate3d(0px, 0px, 0px);
+	  animation-timing-function: linear;
+	}
+	100% {
+	  transform: translate3d(106px, -122px, 0px);
+	  animation-timing-function: linear;
+	}
+  }
+  #main-container .airplane-r1-animation {
+	animation: airplane-r1-animation-keyframes 1.9s linear 0s infinite normal forwards running;
+  }
+  .speedmarker_L {
+	left: 49px;
+	width: 18px;
+	height: 14px;
+	top: 97px;
+	transform-style: preserve-3d;
+	transform: translate3d(0px, 0px, 0px);
+  }
+  .speedmarker_R {
+	width: 13px;
+	height: 18px;
+	left: 110px;
+	top: 152px;
+	transform-style: preserve-3d;
+	transform: translate3d(0px, 0px, 0px);
+  }
+  @keyframes speedmarker-L-animation-keyframes {
+	0% {
+	  transform: translate3d(0px, 0px, 0px);
+	  animation-timing-function: linear;
+	}
+	5.2579% {
+	  transform: translate3d(1px, -1px, 0px);
+	  animation-timing-function: linear;
+	}
+	10.5316% {
+	  transform: translate3d(1px, -0.9091px, 0px);
+	  animation-timing-function: linear;
+	}
+	15.7895% {
+	  transform: translate3d(0.9px, -0.8182px, 0px);
+	  animation-timing-function: linear;
+	}
+	21.0526% {
+	  transform: translate3d(-0.2px, 0.1616px, 0px);
+	  animation-timing-function: linear;
+	}
+	26.3211% {
+	  transform: translate3d(-0.175px, 0.1414px, 0px);
+	  animation-timing-function: linear;
+	}
+	31.5789% {
+	  transform: translate3d(-0.15px, -1.7359px, 0px);
+	  animation-timing-function: linear;
+	}
+	36.8421% {
+	  transform: translate3d(-0.125px, -1.4466px, 0px);
+	  animation-timing-function: linear;
+	}
+	42.1105% {
+	  transform: translate3d(0.7px, -0.1573px, 0px);
+	  animation-timing-function: linear;
+	}
+	47.3684% {
+	  transform: translate3d(-0.475px, 1.882px, 0px);
+	  animation-timing-function: linear;
+	}
+	52.6316% {
+	  transform: translate3d(-0.3167px, 0.2547px, 0px);
+	  animation-timing-function: linear;
+	}
+	57.8895% {
+	  transform: translate3d(-0.1584px, 1.1274px, 0px);
+	  animation-timing-function: linear;
+	}
+	63.1579% {
+	  transform: translate3d(0px, 0px, 0px);
+	  animation-timing-function: linear;
+	}
+	100% {
+	  transform: translate3d(108px, -111px, 0px);
+	  animation-timing-function: linear;
+	}
+  }
+  #main-container .speedmarker-L-animation {
+	animation: speedmarker-L-animation-keyframes 1.9s linear 0s infinite normal forwards running;
+  }
+  @keyframes speedmarker-R-animation-keyframes {
+	0% {
+	  transform: translate3d(0px, 0px, 0px);
+	  animation-timing-function: linear;
+	}
+	5.2579% {
+	  transform: translate3d(1px, -1px, 0px);
+	  animation-timing-function: linear;
+	}
+	10.5316% {
+	  transform: translate3d(1px, -0.9091px, 0px);
+	  animation-timing-function: linear;
+	}
+	15.7895% {
+	  transform: translate3d(0.9px, -0.8182px, 0px);
+	  animation-timing-function: linear;
+	}
+	21.0526% {
+	  transform: translate3d(-0.2px, 0.1616px, 0px);
+	  animation-timing-function: linear;
+	}
+	26.3211% {
+	  transform: translate3d(-0.175px, 0.1414px, 0px);
+	  animation-timing-function: linear;
+	}
+	31.5789% {
+	  transform: translate3d(-0.15px, -1.7359px, 0px);
+	  animation-timing-function: linear;
+	}
+	36.8421% {
+	  transform: translate3d(-0.125px, -1.4466px, 0px);
+	  animation-timing-function: linear;
+	}
+	42.1105% {
+	  transform: translate3d(0.7px, -0.1573px, 0px);
+	  animation-timing-function: linear;
+	}
+	47.3684% {
+	  transform: translate3d(-0.475px, -1.118px, 0px);
+	  animation-timing-function: linear;
+	}
+	52.6316% {
+	  transform: translate3d(-0.3167px, -1.7453px, 0px);
+	  animation-timing-function: linear;
+	}
+	57.8895% {
+	  transform: translate3d(0.8416px, -0.8726px, 0px);
+	  animation-timing-function: linear;
+	}
+	63.1579% {
+	  transform: translate3d(0px, 0px, 0px);
+	  animation-timing-function: linear;
+	}
+	100% {
+	  transform: translate3d(108px, -111px, 0px);
+	  animation-timing-function: linear;
+	}
+  }
+  #main-container .speedmarker-R-animation {
+	animation: speedmarker-R-animation-keyframes 1.9s linear 0s infinite normal forwards running;
+  }
+
+// loader css end
+
+

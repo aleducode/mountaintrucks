@@ -1,0 +1,35 @@
+@charset "UTF-8";
+/*-----------------------------------------------------------------------------------
+
+   Template Name: foxhub
+  Author: Webstrot
+  Version: 1.0.0
+*/
+
+@include for-max-1399 {
+    .logisticContactUs .logisticCapabilitiesCardGroup .logisticCapabilitiesCard h4 {
+        font-size: 32px;
+    }
+}
+@include for-max-1199 {
+    .logisticContactUs .logisticCapabilitiesCardGroup .logisticCapabilitiesCard h4 {
+        font-size: 26px;
+    }
+}
+@include for-max-991 {
+    .logisticContactUs .logisticCapabilitiesCardGroup .row {
+        gap: 20px;
+    }
+}
+@include for-max-767 {
+    .logisticMap .logisticMapInner .logisticMapLocation iframe {
+        height: 400px;
+    }
+    .logisticContactUs .logisticCapabilitiesCardGroup .logisticCapabilitiesCard h4 {
+        font-size: 22px;
+    }
+    .logisticContactUs {
+        padding: 40px 0;
+    }
+}
+

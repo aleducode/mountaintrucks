@@ -1,0 +1,183 @@
+@charset "UTF-8";
+/*-----------------------------------------------------------------------------------
+
+   Template Name: foxhub
+  Author: Webstrot
+  Version: 1.0.0
+*/
+
+// Logistic Footer Section Start
+.logisticFooter {
+    position: relative;
+    overflow: hidden;
+    &:before{
+        content: "";
+        position: absolute;
+        right: -36px;
+        bottom: -32px;
+        background-image: url(../images/mask10.png);
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        width: 1080px;
+        height: 270px;
+        z-index: 1;
+    }
+    .logisticFooterInner {
+        padding: 80px 0;
+        z-index: 1;
+        position: relative;
+        .logisticFooterRow {
+            display: grid;
+            grid-template-columns: 300px 1fr;
+            gap: 40px;
+
+            .logisticFooterInnerRow {
+                display: grid;
+                grid-template-columns: repeat(4, 1fr);
+                gap: 40px;
+            }
+
+            .lfColumn {
+                width: fit-content;
+                margin: 0 auto;
+
+                .lfLogo {
+                    margin-bottom: 20px;
+                }
+
+                .lfPara {
+                    color: #FFF;
+                    font-family: $varelaRoundFont;
+                    font-size: 18px;
+                    font-weight: $fw400;
+                }
+
+                .lfSocialMediaIcon {
+                    ul {
+                        gap: 10px;
+
+                        li {
+                            a {
+                                color: #FFF;
+                                font-size: 20px;
+                                font-weight: $fw400;
+                                padding: 0;
+                                width: 50px;
+                                height: 50px;
+                                border: double 1px transparent;
+                                border-radius: 50%;
+                                background-image: linear-gradient(80deg, #FF2189 13.83%, #43DCFF 70.07%);
+                                background-origin: border-box;
+                                background-clip: content-box, border-box;
+                                display: flex;
+                                align-items: center;
+                                justify-content: center;
+                                box-shadow: 0 10px 20px rgba(0, 0, 0, 0.19), 0 6px 6px rgba(0, 0, 0, 0.23);
+
+                                i.fa, svg {
+                                    transition: all 0.4s ease;
+                                }
+
+                                &:hover {
+                                    i.fa, svg {
+                                        transform: rotate(360deg);
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+
+                .logisticFooterHead {
+                    h4 {
+                        color: $textWhite;
+                        font-family: $vigaFont;
+                        font-size: 22px;
+                        font-weight: $fw500;
+                        margin-bottom: 40px;
+                    }
+                }
+
+                .logisticFooterLink {
+                    ul {
+                        gap: 10px;
+
+                        li {
+                            a {
+                                color: $textWhite;
+                                font-family: $varelaRoundFont;
+                                font-size: 16px;
+                                font-weight: $fw400;
+                                position: relative;
+                                padding: 0px 0px 0px 20px;
+
+                                &:before {
+                                    content: '';
+                                    position: absolute;
+                                    width: 6px;
+                                    height: 6px;
+                                    display: inline-block;
+                                    border-radius: 50px;
+                                    background-color: #fff;
+                                    top: 9px;
+                                    left: 0;
+                                }
+
+                                &:hover {
+                                    color: #9f9ffd;
+
+                                    &:before {
+                                        background-color: #9f9ffd;
+                                    }
+                                }
+                            }
+                        }
+                    }
+
+                    .contactUs {
+                        li {
+                            a {
+                                display: grid;
+                                grid-template-columns: 20px 1fr;
+                                gap: 10px;
+                                padding-left: 0;
+                                img{
+                                    margin-top: 9px;
+                                }
+
+                                &:before {
+                                    content: unset;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .logisticFooterCopyright {
+        border-top: 1px solid rgba(255, 255, 255, 0.15);
+        padding: 20px;
+
+        p {
+            color: $textWhite;
+            font-family: $varelaRoundFont;
+            font-size: 16px;
+            font-weight: $fw400;
+            text-align: center;
+
+            a {
+                color: $textWhite;
+                text-decoration: none;
+
+                &:hover {
+                    text-decoration: underline;
+                    color: #9f9ffd;
+                }
+            }
+        }
+    }
+}
+// Logistic Footer Section End

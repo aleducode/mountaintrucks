@@ -1,0 +1,118 @@
+@charset "UTF-8";
+/*-----------------------------------------------------------------------------------
+
+   Template Name: foxhub
+  Author: Webstrot
+  Version: 1.0.0
+*/
+
+@include for-max-1599 {
+    .logisticProductServices .logisticProductServicesInner .logisticProductServiceCardGroup .logisticProductServicesCard {
+        padding: 15px;
+    }
+}
+
+@include for-max-1399 {
+    .logisticOurProcess .logisticOurProcessInner .logisticOurProcessGroup .logisticOurProcessSlider .owlCarouselOurProcess .logisticOurProcessCard h2 {
+        font-size: 26px;
+    }
+    .logisticOurProcess .logisticOurProcessInner .logisticOurProcessGroup .logisticOurProcessSlider .owlCarouselOurProcess .logisticOurProcessCard span.logisticOurProcessNumber {
+        font-size: 100px;
+    }
+    .owlCarouselBar .owlCarouselDots .owl-dot {
+        width: 50px;
+    }
+    .owlCarouselBar .owlCarouselNav a {
+        width: 60px;
+        height: 60px;
+        font-size: 24px;
+    }
+}
+
+@include for-max-1199 {
+    .logisticOurProcess .logisticOurProcessInner .logisticOurProcessGroup .logisticOurProcessSlider .owlCarouselOurProcess .logisticOurProcessCard p {
+        font-size: 16px;
+    }
+    .logisticOurProcess .logisticOurProcessInner .logisticOurProcessGroup .logisticOurProcessSlider .owlCarouselOurProcess .logisticOurProcessCard h2 {
+        font-size: 22px;
+    }
+    .owlCarouselBar .owlCarouselNav a {
+        width: 50px;
+        height: 50px;
+    }
+    .logisticOurProcess .logisticOurProcessInner .logisticOurProcessGroup .logisticOurProcessSlider .owlCarouselOurProcess .logisticOurProcessCard span.logisticOurProcessNumber {
+        font-size: 80px;
+    }
+    .owlCarouselBar .owlCarouselDots {
+        display: flex;
+        align-items: center;
+    }
+    .logisticProductServices, .logisticServiceCenter {
+        padding: 40px 0;
+    }
+}
+
+@include for-max-991 {
+    .owlCarouselBar {
+        position: static;
+        margin-top: 40px;
+    }
+    .logisticFaq {
+        padding: 0 0 40px;
+    }
+    .logisticFaq .logisticFaqInner .logisticFaqAccordion .card .card-header a.btn {
+        font-size: 20px;
+    }
+    .logisticFaq .logisticFaqInner .logisticFaqAccordion .card .card-body {
+        font-size: 16px;
+    }
+}
+
+@include for-max-767 {
+    .logisticServiceCenter .logisticServiceCenterInner .logisticServiceCenterBanner .logisticServiceCenterImg1 {
+        margin-bottom: 20px;
+    }
+    .logisticFaq .logisticFaqInner .logisticFaqAccordion .card .card-header a.btn {
+        font-size: 18px;
+    }
+}
+
+@include for-max-575 {
+    .owlCarouselBar .owlCarouselDots .owl-dot {
+        width: 40px;
+    }
+    .logisticProductServices .logisticProductServicesInner .logisticProductServiceCardGroup .logisticProductServicesCard .logisticProductServicesTxt p {
+        font-size: 16px;
+    }
+    .logisticProductServices .logisticProductServicesInner .logisticProductServiceCardGroup .logisticProductServicesCard .logisticProductServicesTxt h4, .logisticOurProcess .logisticOurProcessInner .logisticOurProcessGroup .logisticOurProcessSlider .owlCarouselOurProcess .logisticOurProcessCard h2 {
+        font-size: 20px;
+    }
+}
+@include for-max-450 {
+    .owlCarouselBar .owlCarouselDots .owl-dot {
+        width: 20px;
+    }
+    .owlCarouselBar .owlCarouselNav a {
+        width: 40px;
+        height: 40px;
+        font-size: 20px;
+    }
+    .logisticOurProcess .logisticOurProcessInner .logisticOurProcessGroup .logisticOurProcessSlider .owlCarouselOurProcess .logisticOurProcessCard {
+        padding: 20px 25px 30px;
+    }
+    .logisticProductServices .logisticProductServicesInner .logisticProductServiceCardGroup .logisticProductServicesCard .logisticProductServicesTxt p, .logisticOurProcess .logisticOurProcessInner .logisticOurProcessGroup .logisticOurProcessSlider .owlCarouselOurProcess .logisticOurProcessCard p {
+        font-size: 14px;
+    }
+    .logisticProductServices .logisticProductServicesInner .logisticProductServiceCardGroup .logisticProductServicesCard .logisticProductServicesTxt h4, .logisticOurProcess .logisticOurProcessInner .logisticOurProcessGroup .logisticOurProcessSlider .owlCarouselOurProcess .logisticOurProcessCard h2 {
+        font-size: 18px;
+    }
+    .primaryBtn {
+        font-size: 14px;
+    }
+    .logisticFaq .logisticFaqInner .logisticFaqAccordion .card .card-header a.btn {
+        font-size: 16px;
+    }
+    .logisticFaq .logisticFaqInner .logisticFaqAccordion .card .card-body {
+        font-size: 14px;
+    }
+}

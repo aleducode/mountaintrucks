@@ -1,0 +1,186 @@
+
+@charset "UTF-8";
+/*-----------------------------------------------------------------------------------
+
+   Template Name: foxhub
+  Author: Webstrot
+ Version: 1.0.0
+*/
+
+/************ TABLE OF CONTENTS ***************
+
+  01. agent single
+  02. personal experience
+
+**********************************************/
+
+/*agent single*/
+.logisticAgentSingle {
+    padding: 80px 0;
+    .logisticAgentSingleInner {
+        .row{
+            align-items: center;
+        }
+        // .logisticAgentSingleImg{}
+        .logisticAgentSingleContent {
+            .logisticAgentHead {
+                margin-bottom: 20px;
+                h5 {
+                    color: #FFF;
+                    font-family: $vigaFont;
+                    font-size: 46px;
+                    font-weight: $fw400;
+                }
+
+                small {
+                    color: #FFF;
+                    font-family: $varelaRoundFont;
+                    font-size: 18px;
+                    font-weight: $fw400;
+                }
+            }
+
+            span {
+                color: #FFF;
+                font-family: $robotoFont;
+                font-size: 30px;
+                font-style: italic;
+                font-weight: $fw400;
+                display: inline-block;
+                margin-bottom: 20px;
+            }
+
+            p {
+                color: #FFF;
+                font-family: $varelaRoundFont;
+                font-size: 18px;
+                font-weight: $fw400;
+            }
+
+            .logisticAgentTbl {
+                tbody {
+                    tr {
+                        th {
+                            color: $textWhite;
+                            font-family: $vigaFont;
+                            font-size: 26px;
+                            font-weight: $fw400;
+                        }
+
+                        td {
+                            color: $textWhite;
+                            font-family: $varelaRoundFont;
+                            font-size: 18px;
+                            font-weight: $fw400;
+                        }
+                    }
+                }
+            }
+
+            .logisticAgentSocial {
+                display: flex;
+                align-items: center;
+                gap: 20px;
+                list-style: none;
+                padding: 0;
+                margin: 0;
+
+                li {
+                    a {
+                        &.whatsapp,
+                        &.facebook,
+                        &.twitter {
+                            &:hover {
+                                svg {
+                                    path {
+                                        fill: #9194FB;
+                                    }
+                                }
+                            }
+
+                        }
+                        &.instagram{
+                            &:hover {
+                                svg {
+                                    path {
+                                        stroke: #9194FB;
+                                    }
+                                }
+                            } 
+                        }
+                    }
+                }
+            }
+
+            .logisticProgress {
+                margin-top:25px;
+                .logisticProgressBar {
+                    margin-bottom: 20px;
+
+                    .logisticProgContant {
+                        margin-bottom: 10px;
+
+                        .logisticProgName {
+                            h2 {
+                                color: $textWhite;
+                                font-family: $vigaFont;
+                                font-size: 16px;
+                                font-weight: $fw400;
+                                margin-bottom: 0;
+                            }
+                        }
+
+                        .logisticProgPercent {
+                            span {
+                                color: $textWhite;
+                                font-family: $robotoFont;
+                                font-size: 16px;
+                                font-weight: $fw400;
+                                margin-bottom: 0;
+                            }
+                        }
+                    }
+
+                    .progress {
+                        height: 10px;
+
+                        .progress-bar {
+                            border-radius: 10px;
+                        }
+
+                        &.progressOrderReceived {
+                            .progress-bar {
+                                background: linear-gradient(90deg, #FAB71E 0.23%, #FBDC94 99.64%);
+                            }
+                        }
+
+                        &.progressCustomsProcessing {
+                            .progress-bar {
+                                background: linear-gradient(90deg, #9194FB 0.23%, #B2AEFF 99.64%);
+                            }
+                        }
+
+                        &.progressCustomsClearance {
+                            .progress-bar {
+                                background: linear-gradient(90deg, #FD6B6B 0.23%, #FE8783 99.64%);
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+/*agent single*/
+
+/*personal experience*/
+.logisticPersonalExperience{
+    padding: 40px 0;
+}
+/*personal experience*/
+
+
+
+
+
+
